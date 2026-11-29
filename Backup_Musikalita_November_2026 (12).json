@@ -1,0 +1,6526 @@
+{
+  "month": 10,
+  "year": 2026,
+  "masterData": {
+    "1": {
+      "studio1": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "",
+          "paid": false
+        },
+        "16.00 - 17.00": {
+          "name": "",
+          "paid": false
+        },
+        "17.00 - 18.00": {
+          "name": "",
+          "paid": false
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "",
+          "paid": false
+        },
+        "20.00 - 21.00": {
+          "name": "",
+          "paid": false
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "studio2": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "",
+          "paid": false
+        },
+        "16.00 - 17.00": {
+          "name": "",
+          "paid": false
+        },
+        "17.00 - 18.00": {
+          "name": "",
+          "paid": false
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "",
+          "paid": false
+        },
+        "20.00 - 21.00": {
+          "name": "",
+          "paid": false
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "les": [
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        }
+      ]
+    },
+    "2": {
+      "studio1": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "",
+          "paid": false
+        },
+        "16.00 - 17.00": {
+          "name": "",
+          "paid": false
+        },
+        "17.00 - 18.00": {
+          "name": "",
+          "paid": false
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "",
+          "paid": false
+        },
+        "20.00 - 21.00": {
+          "name": "",
+          "paid": false
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "studio2": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "",
+          "paid": false
+        },
+        "16.00 - 17.00": {
+          "name": "",
+          "paid": false
+        },
+        "17.00 - 18.00": {
+          "name": "",
+          "paid": false
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "",
+          "paid": false
+        },
+        "20.00 - 21.00": {
+          "name": "",
+          "paid": false
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "les": [
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        }
+      ]
+    },
+    "3": {
+      "studio1": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "",
+          "paid": false
+        },
+        "16.00 - 17.00": {
+          "name": "",
+          "paid": false
+        },
+        "17.00 - 18.00": {
+          "name": "",
+          "paid": false
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "",
+          "paid": false
+        },
+        "20.00 - 21.00": {
+          "name": "",
+          "paid": false
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "studio2": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "",
+          "paid": false
+        },
+        "16.00 - 17.00": {
+          "name": "",
+          "paid": false
+        },
+        "17.00 - 18.00": {
+          "name": "",
+          "paid": false
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "",
+          "paid": false
+        },
+        "20.00 - 21.00": {
+          "name": "",
+          "paid": false
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "les": [
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        }
+      ]
+    },
+    "4": {
+      "studio1": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "",
+          "paid": false
+        },
+        "16.00 - 17.00": {
+          "name": "",
+          "paid": false
+        },
+        "17.00 - 18.00": {
+          "name": "",
+          "paid": false
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "",
+          "paid": false
+        },
+        "20.00 - 21.00": {
+          "name": "",
+          "paid": false
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "studio2": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "",
+          "paid": false
+        },
+        "16.00 - 17.00": {
+          "name": "",
+          "paid": false
+        },
+        "17.00 - 18.00": {
+          "name": "",
+          "paid": false
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "",
+          "paid": false
+        },
+        "20.00 - 21.00": {
+          "name": "",
+          "paid": false
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "les": [
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        }
+      ]
+    },
+    "5": {
+      "studio1": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "",
+          "paid": false
+        },
+        "16.00 - 17.00": {
+          "name": "",
+          "paid": false
+        },
+        "17.00 - 18.00": {
+          "name": "",
+          "paid": false
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "",
+          "paid": false
+        },
+        "20.00 - 21.00": {
+          "name": "",
+          "paid": false
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "studio2": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "",
+          "paid": false
+        },
+        "16.00 - 17.00": {
+          "name": "",
+          "paid": false
+        },
+        "17.00 - 18.00": {
+          "name": "",
+          "paid": false
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "",
+          "paid": false
+        },
+        "20.00 - 21.00": {
+          "name": "",
+          "paid": false
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "les": [
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        }
+      ]
+    },
+    "6": {
+      "studio1": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "",
+          "paid": false
+        },
+        "16.00 - 17.00": {
+          "name": "",
+          "paid": false
+        },
+        "17.00 - 18.00": {
+          "name": "",
+          "paid": false
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "",
+          "paid": false
+        },
+        "20.00 - 21.00": {
+          "name": "",
+          "paid": false
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "studio2": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "",
+          "paid": false
+        },
+        "16.00 - 17.00": {
+          "name": "",
+          "paid": false
+        },
+        "17.00 - 18.00": {
+          "name": "",
+          "paid": false
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "",
+          "paid": false
+        },
+        "20.00 - 21.00": {
+          "name": "",
+          "paid": false
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "les": [
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        }
+      ]
+    },
+    "7": {
+      "studio1": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "",
+          "paid": false
+        },
+        "16.00 - 17.00": {
+          "name": "",
+          "paid": false
+        },
+        "17.00 - 18.00": {
+          "name": "",
+          "paid": false
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "",
+          "paid": false
+        },
+        "20.00 - 21.00": {
+          "name": "",
+          "paid": false
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "studio2": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "",
+          "paid": false
+        },
+        "16.00 - 17.00": {
+          "name": "",
+          "paid": false
+        },
+        "17.00 - 18.00": {
+          "name": "",
+          "paid": false
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "",
+          "paid": false
+        },
+        "20.00 - 21.00": {
+          "name": "",
+          "paid": false
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "les": [
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        }
+      ]
+    },
+    "8": {
+      "studio1": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "",
+          "paid": false
+        },
+        "16.00 - 17.00": {
+          "name": "",
+          "paid": false
+        },
+        "17.00 - 18.00": {
+          "name": "",
+          "paid": false
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "",
+          "paid": false
+        },
+        "20.00 - 21.00": {
+          "name": "",
+          "paid": false
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "studio2": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "",
+          "paid": false
+        },
+        "16.00 - 17.00": {
+          "name": "",
+          "paid": false
+        },
+        "17.00 - 18.00": {
+          "name": "",
+          "paid": false
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "",
+          "paid": false
+        },
+        "20.00 - 21.00": {
+          "name": "",
+          "paid": false
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "les": [
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        }
+      ]
+    },
+    "9": {
+      "studio1": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "",
+          "paid": false
+        },
+        "16.00 - 17.00": {
+          "name": "",
+          "paid": false
+        },
+        "17.00 - 18.00": {
+          "name": "",
+          "paid": false
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "",
+          "paid": false
+        },
+        "20.00 - 21.00": {
+          "name": "",
+          "paid": false
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "studio2": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "",
+          "paid": false
+        },
+        "16.00 - 17.00": {
+          "name": "",
+          "paid": false
+        },
+        "17.00 - 18.00": {
+          "name": "",
+          "paid": false
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "",
+          "paid": false
+        },
+        "20.00 - 21.00": {
+          "name": "",
+          "paid": false
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "les": [
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        }
+      ]
+    },
+    "10": {
+      "studio1": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "",
+          "paid": false
+        },
+        "16.00 - 17.00": {
+          "name": "",
+          "paid": false
+        },
+        "17.00 - 18.00": {
+          "name": "",
+          "paid": false
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "",
+          "paid": false
+        },
+        "20.00 - 21.00": {
+          "name": "",
+          "paid": false
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "studio2": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "",
+          "paid": false
+        },
+        "16.00 - 17.00": {
+          "name": "",
+          "paid": false
+        },
+        "17.00 - 18.00": {
+          "name": "",
+          "paid": false
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "",
+          "paid": false
+        },
+        "20.00 - 21.00": {
+          "name": "",
+          "paid": false
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "les": [
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        }
+      ]
+    },
+    "11": {
+      "studio1": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "grivalix",
+          "paid": true
+        },
+        "14.00 - 15.00": {
+          "name": "grivalix",
+          "paid": true
+        },
+        "15.00 - 16.00": {
+          "name": "",
+          "paid": false
+        },
+        "16.00 - 17.00": {
+          "name": "",
+          "paid": false
+        },
+        "17.00 - 18.00": {
+          "name": "Ocean Shana Rumiris A.",
+          "paid": true
+        },
+        "18.00 - 19.00": {
+          "name": "Ocean Shana Rumiris A.",
+          "paid": true
+        },
+        "19.00 - 20.00": {
+          "name": "Daniel Ary Kristianto",
+          "paid": true
+        },
+        "20.00 - 21.00": {
+          "name": "Daniel Ary Kristianto",
+          "paid": true
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "studio2": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "Hana",
+          "paid": true
+        },
+        "15.00 - 16.00": {
+          "name": "Hana",
+          "paid": true
+        },
+        "16.00 - 17.00": {
+          "name": "Nada",
+          "paid": true
+        },
+        "17.00 - 18.00": {
+          "name": "Nada",
+          "paid": true
+        },
+        "18.00 - 19.00": {
+          "name": "Nafathera",
+          "paid": true
+        },
+        "19.00 - 20.00": {
+          "name": "Nafathera",
+          "paid": true
+        },
+        "20.00 - 21.00": {
+          "name": "",
+          "paid": false
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "les": [
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        }
+      ]
+    },
+    "12": {
+      "studio1": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": true
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": true,
+          "editing": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "",
+          "paid": false
+        },
+        "16.00 - 17.00": {
+          "name": "",
+          "paid": false
+        },
+        "17.00 - 18.00": {
+          "name": "chamila",
+          "paid": true,
+          "price": "100000",
+          "editing": false
+        },
+        "18.00 - 19.00": {
+          "name": "chamila",
+          "paid": true
+        },
+        "19.00 - 20.00": {
+          "name": "riuh",
+          "paid": true,
+          "editing": true
+        },
+        "20.00 - 21.00": {
+          "name": "riuh",
+          "paid": true
+        },
+        "21.00 - 22.00": {
+          "name": "nutella bear",
+          "paid": true
+        },
+        "22.00 - 23.00": {
+          "name": "nutella bear",
+          "paid": true
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "studio2": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false,
+          "editing": true
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "",
+          "paid": false
+        },
+        "16.00 - 17.00": {
+          "name": "Adi",
+          "paid": true,
+          "editing": true
+        },
+        "17.00 - 18.00": {
+          "name": "Adi",
+          "paid": true
+        },
+        "18.00 - 19.00": {
+          "name": "Dennis",
+          "paid": true,
+          "editing": false
+        },
+        "19.00 - 20.00": {
+          "name": "Dennis",
+          "paid": true
+        },
+        "20.00 - 21.00": {
+          "name": " Safa",
+          "paid": true
+        },
+        "21.00 - 22.00": {
+          "name": " Safa",
+          "paid": true
+        },
+        "22.00 - 23.00": {
+          "name": " Safa",
+          "paid": true
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "les": [
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        }
+      ]
+    },
+    "13": {
+      "studio1": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false,
+          "editing": true
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false,
+          "editing": true
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "Kenzie",
+          "paid": true,
+          "editing": false,
+          "price": "60000"
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "Lala",
+          "paid": true,
+          "editing": false
+        },
+        "16.00 - 17.00": {
+          "name": "Lala",
+          "paid": true,
+          "editing": false
+        },
+        "17.00 - 18.00": {
+          "name": "Lala",
+          "paid": true,
+          "editing": false
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "Angela",
+          "paid": true
+        },
+        "20.00 - 21.00": {
+          "name": "",
+          "paid": false
+        },
+        "21.00 - 22.00": {
+          "name": "raffa",
+          "paid": true
+        },
+        "22.00 - 23.00": {
+          "name": "raffa",
+          "paid": true
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "studio2": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "Sandra M.",
+          "paid": true,
+          "editing": false
+        },
+        "15.00 - 16.00": {
+          "name": "Sandra M.",
+          "paid": true
+        },
+        "16.00 - 17.00": {
+          "name": "Aira",
+          "paid": true,
+          "editing": false
+        },
+        "17.00 - 18.00": {
+          "name": "Aira",
+          "paid": true
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": " Beros",
+          "paid": true,
+          "editing": false
+        },
+        "20.00 - 21.00": {
+          "name": " Beros",
+          "paid": true
+        },
+        "21.00 - 22.00": {
+          "name": " Beros",
+          "paid": true
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "les": [
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        }
+      ]
+    },
+    "14": {
+      "studio1": {
+        "08.00 - 09.00": {
+          "name": "Tifa",
+          "paid": true,
+          "editing": false
+        },
+        "09.00 - 10.00": {
+          "name": "Tifa",
+          "paid": true
+        },
+        "10.00 - 11.00": {
+          "name": "Tifa",
+          "paid": true
+        },
+        "11.00 - 12.00": {
+          "name": "Nusa",
+          "paid": true,
+          "editing": false
+        },
+        "12.00 - 13.00": {
+          "name": "Nusa",
+          "paid": true
+        },
+        "13.00 - 14.00": {
+          "name": "Nusa",
+          "paid": true
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "Andaru",
+          "paid": true,
+          "editing": false
+        },
+        "16.00 - 17.00": {
+          "name": "Andaru",
+          "paid": true
+        },
+        "17.00 - 18.00": {
+          "name": "Adwan",
+          "paid": true
+        },
+        "18.00 - 19.00": {
+          "name": "Adwan",
+          "paid": true
+        },
+        "19.00 - 20.00": {
+          "name": "Atha ",
+          "paid": true,
+          "editing": false
+        },
+        "20.00 - 21.00": {
+          "name": "Atha ",
+          "paid": true
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "Close Order",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "Close order",
+          "paid": false
+        }
+      },
+      "studio2": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "Intan Evelyna",
+          "paid": true
+        },
+        "11.00 - 12.00": {
+          "name": "Intan Evelyna",
+          "paid": true
+        },
+        "12.00 - 13.00": {
+          "name": "Veronica Amadeta",
+          "paid": true,
+          "editing": false
+        },
+        "13.00 - 14.00": {
+          "name": "Veronica Amadeta",
+          "paid": true,
+          "editing": false
+        },
+        "14.00 - 15.00": {
+          "name": "Isa",
+          "paid": true
+        },
+        "15.00 - 16.00": {
+          "name": "Isa",
+          "paid": true
+        },
+        "16.00 - 17.00": {
+          "name": "",
+          "paid": false
+        },
+        "17.00 - 18.00": {
+          "name": "\t Angela ",
+          "paid": true
+        },
+        "18.00 - 19.00": {
+          "name": "Sabilaabelia",
+          "paid": true
+        },
+        "19.00 - 20.00": {
+          "name": "Sabilaabelia",
+          "paid": true
+        },
+        "20.00 - 21.00": {
+          "name": "",
+          "paid": false
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "les": [
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        }
+      ]
+    },
+    "15": {
+      "studio1": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "Yola Anestia",
+          "paid": true
+        },
+        "10.00 - 11.00": {
+          "name": "Yola Anestia",
+          "paid": true
+        },
+        "11.00 - 12.00": {
+          "name": "Rise Orchestra",
+          "paid": true,
+          "editing": false
+        },
+        "12.00 - 13.00": {
+          "name": "Rise Orchestra",
+          "paid": true,
+          "editing": false
+        },
+        "13.00 - 14.00": {
+          "name": "Kelompok 4 Delayota",
+          "paid": true
+        },
+        "14.00 - 15.00": {
+          "name": "Kelompok 4 Delayota",
+          "paid": true
+        },
+        "15.00 - 16.00": {
+          "name": "Evan",
+          "paid": true,
+          "editing": false,
+          "price": ""
+        },
+        "16.00 - 17.00": {
+          "name": "Evan",
+          "paid": true,
+          "editing": false,
+          "price": ""
+        },
+        "17.00 - 18.00": {
+          "name": "Evan",
+          "paid": true
+        },
+        "18.00 - 19.00": {
+          "name": "Evan",
+          "paid": true
+        },
+        "19.00 - 20.00": {
+          "name": "Goldnexus band",
+          "paid": true
+        },
+        "20.00 - 21.00": {
+          "name": "Goldnexus band",
+          "paid": true
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false,
+          "editing": false,
+          "price": ""
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "studio2": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "dr. Andhiko",
+          "paid": true
+        },
+        "11.00 - 12.00": {
+          "name": "dr. Andhiko",
+          "paid": true
+        },
+        "12.00 - 13.00": {
+          "name": "Aleena ",
+          "paid": true
+        },
+        "13.00 - 14.00": {
+          "name": "Aleena ",
+          "paid": true
+        },
+        "14.00 - 15.00": {
+          "name": "Talita Aqilah",
+          "paid": true
+        },
+        "15.00 - 16.00": {
+          "name": "Talita Aqilah",
+          "paid": true
+        },
+        "16.00 - 17.00": {
+          "name": "kelompok fts",
+          "paid": true
+        },
+        "17.00 - 18.00": {
+          "name": "kelompok fts",
+          "paid": true
+        },
+        "18.00 - 19.00": {
+          "name": "Dennis",
+          "paid": true
+        },
+        "19.00 - 20.00": {
+          "name": "Dennis",
+          "paid": true
+        },
+        "20.00 - 21.00": {
+          "name": "Kendra",
+          "paid": true
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "les": [
+        {
+          "name": "Aji",
+          "room": "4",
+          "hours": "16.00-18.00",
+          "cost": "60.000",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        }
+      ]
+    },
+    "16": {
+      "studio1": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": true,
+          "editing": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": true
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "Intan Evelyna",
+          "paid": true
+        },
+        "16.00 - 17.00": {
+          "name": "Intan Evelyna",
+          "paid": true
+        },
+        "17.00 - 18.00": {
+          "name": "Kirana",
+          "paid": true
+        },
+        "18.00 - 19.00": {
+          "name": "Kirana",
+          "paid": true
+        },
+        "19.00 - 20.00": {
+          "name": "Moverse",
+          "paid": true,
+          "editing": false
+        },
+        "20.00 - 21.00": {
+          "name": "Moverse",
+          "paid": true,
+          "editing": false
+        },
+        "21.00 - 22.00": {
+          "name": "Bagas Nur",
+          "paid": true
+        },
+        "22.00 - 23.00": {
+          "name": "Bagas Nur",
+          "paid": true
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "studio2": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "Danang Suta W",
+          "paid": true
+        },
+        "15.00 - 16.00": {
+          "name": "Danang Suta W",
+          "paid": true
+        },
+        "16.00 - 17.00": {
+          "name": "Danang Suta W",
+          "paid": true
+        },
+        "17.00 - 18.00": {
+          "name": "Danang Suta W",
+          "paid": true
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "Goldnexus band",
+          "paid": true
+        },
+        "20.00 - 21.00": {
+          "name": "Goldnexus band",
+          "paid": true
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "les": [
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        }
+      ]
+    },
+    "17": {
+      "studio1": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "Cahyo",
+          "paid": true
+        },
+        "14.00 - 15.00": {
+          "name": "Cahyo",
+          "paid": true
+        },
+        "15.00 - 16.00": {
+          "name": "Fania",
+          "paid": true,
+          "editing": false,
+          "price": ""
+        },
+        "16.00 - 17.00": {
+          "name": "",
+          "paid": false,
+          "editing": false,
+          "price": ""
+        },
+        "17.00 - 18.00": {
+          "name": "Fatan",
+          "paid": true
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "Nafathera",
+          "paid": true,
+          "editing": false,
+          "price": ""
+        },
+        "20.00 - 21.00": {
+          "name": "Nafathera",
+          "paid": true,
+          "editing": false,
+          "price": ""
+        },
+        "21.00 - 22.00": {
+          "name": " sysfest 2026",
+          "paid": true,
+          "editing": false,
+          "price": ""
+        },
+        "22.00 - 23.00": {
+          "name": " sysfest 2026",
+          "paid": true,
+          "editing": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "studio2": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "",
+          "paid": false
+        },
+        "16.00 - 17.00": {
+          "name": "Fathin",
+          "paid": true,
+          "editing": false,
+          "price": ""
+        },
+        "17.00 - 18.00": {
+          "name": "",
+          "paid": false,
+          "editing": false,
+          "price": ""
+        },
+        "18.00 - 19.00": {
+          "name": "Bearing",
+          "paid": true
+        },
+        "19.00 - 20.00": {
+          "name": "Bearing",
+          "paid": true
+        },
+        "20.00 - 21.00": {
+          "name": "Juan",
+          "paid": true
+        },
+        "21.00 - 22.00": {
+          "name": "Juan",
+          "paid": true
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "les": [
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        }
+      ]
+    },
+    "18": {
+      "studio1": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "Raihan",
+          "paid": true
+        },
+        "16.00 - 17.00": {
+          "name": "Raihan",
+          "paid": true
+        },
+        "17.00 - 18.00": {
+          "name": " chamila",
+          "paid": true
+        },
+        "18.00 - 19.00": {
+          "name": " chamila",
+          "paid": true
+        },
+        "19.00 - 20.00": {
+          "name": "Moverse",
+          "paid": true
+        },
+        "20.00 - 21.00": {
+          "name": "Moverse",
+          "paid": true
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false,
+          "editing": false,
+          "price": ""
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false,
+          "editing": false,
+          "price": ""
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "studio2": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "KN YK",
+          "paid": true
+        },
+        "15.00 - 16.00": {
+          "name": "KN YK",
+          "paid": true
+        },
+        "16.00 - 17.00": {
+          "name": "Dane",
+          "paid": true
+        },
+        "17.00 - 18.00": {
+          "name": "Dane",
+          "paid": true
+        },
+        "18.00 - 19.00": {
+          "name": "Cinta",
+          "paid": true
+        },
+        "19.00 - 20.00": {
+          "name": "Cinta",
+          "paid": true
+        },
+        "20.00 - 21.00": {
+          "name": "Evolution",
+          "paid": true
+        },
+        "21.00 - 22.00": {
+          "name": "Evolution",
+          "paid": true
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "les": [
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        }
+      ]
+    },
+    "19": {
+      "studio1": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "Gabe",
+          "paid": true
+        },
+        "15.00 - 16.00": {
+          "name": "Louiandfriends",
+          "paid": true
+        },
+        "16.00 - 17.00": {
+          "name": "Louiandfriends",
+          "paid": true
+        },
+        "17.00 - 18.00": {
+          "name": "Eva",
+          "paid": true
+        },
+        "18.00 - 19.00": {
+          "name": "Eva",
+          "paid": true,
+          "editing": false,
+          "price": ""
+        },
+        "19.00 - 20.00": {
+          "name": " Ava",
+          "paid": true,
+          "editing": false,
+          "price": ""
+        },
+        "20.00 - 21.00": {
+          "name": " Ava",
+          "paid": true,
+          "editing": false,
+          "price": ""
+        },
+        "21.00 - 22.00": {
+          "name": "Beton Bertulang",
+          "paid": true,
+          "editing": false,
+          "price": ""
+        },
+        "22.00 - 23.00": {
+          "name": "Beton Bertulang",
+          "paid": true,
+          "editing": false,
+          "price": ""
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "studio2": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "Sahda",
+          "paid": true
+        },
+        "11.00 - 12.00": {
+          "name": "Sahda",
+          "paid": true
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "Gabe",
+          "paid": true
+        },
+        "14.00 - 15.00": {
+          "name": "vale",
+          "paid": true,
+          "editing": false,
+          "price": ""
+        },
+        "15.00 - 16.00": {
+          "name": "vale",
+          "paid": true,
+          "editing": false,
+          "price": ""
+        },
+        "16.00 - 17.00": {
+          "name": "Dennis",
+          "paid": true
+        },
+        "17.00 - 18.00": {
+          "name": "Dennis",
+          "paid": true
+        },
+        "18.00 - 19.00": {
+          "name": "BBTS",
+          "paid": true
+        },
+        "19.00 - 20.00": {
+          "name": "BBTS",
+          "paid": true
+        },
+        "20.00 - 21.00": {
+          "name": "Hans Lago",
+          "paid": true
+        },
+        "21.00 - 22.00": {
+          "name": "Hans Lago",
+          "paid": true
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "les": [
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        }
+      ]
+    },
+    "20": {
+      "studio1": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "FMF ZFEST",
+          "paid": true
+        },
+        "10.00 - 11.00": {
+          "name": "FMF ZFEST",
+          "paid": true
+        },
+        "11.00 - 12.00": {
+          "name": "Devara",
+          "paid": true
+        },
+        "12.00 - 13.00": {
+          "name": "Devara",
+          "paid": true
+        },
+        "13.00 - 14.00": {
+          "name": "el",
+          "paid": true
+        },
+        "14.00 - 15.00": {
+          "name": "el",
+          "paid": true
+        },
+        "15.00 - 16.00": {
+          "name": "Mangkubumi ",
+          "paid": true
+        },
+        "16.00 - 17.00": {
+          "name": "Mangkubumi ",
+          "paid": true
+        },
+        "17.00 - 18.00": {
+          "name": "",
+          "paid": false
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "Gereja Toraja",
+          "paid": true
+        },
+        "20.00 - 21.00": {
+          "name": "Gereja Toraja",
+          "paid": true
+        },
+        "21.00 - 22.00": {
+          "name": "Mild Motion",
+          "paid": true
+        },
+        "22.00 - 23.00": {
+          "name": "Mild Motion",
+          "paid": true
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "studio2": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "michael ganesha",
+          "paid": true
+        },
+        "11.00 - 12.00": {
+          "name": "michael ganesha",
+          "paid": true
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false,
+          "editing": false,
+          "price": ""
+        },
+        "13.00 - 14.00": {
+          "name": "Fikar FM",
+          "paid": true
+        },
+        "14.00 - 15.00": {
+          "name": "Fikar FM",
+          "paid": true
+        },
+        "15.00 - 16.00": {
+          "name": "Fikar FM",
+          "paid": true
+        },
+        "16.00 - 17.00": {
+          "name": "MKIK",
+          "paid": true
+        },
+        "17.00 - 18.00": {
+          "name": "MKIK",
+          "paid": true
+        },
+        "18.00 - 19.00": {
+          "name": "Dennis",
+          "paid": true
+        },
+        "19.00 - 20.00": {
+          "name": "Dennis",
+          "paid": true
+        },
+        "20.00 - 21.00": {
+          "name": "Moverse",
+          "paid": true
+        },
+        "21.00 - 22.00": {
+          "name": "Moverse",
+          "paid": true
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "les": [
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        }
+      ]
+    },
+    "21": {
+      "studio1": {
+        "08.00 - 09.00": {
+          "name": "veronica amadeta",
+          "paid": true,
+          "editing": false,
+          "price": ""
+        },
+        "09.00 - 10.00": {
+          "name": "veronica amadeta",
+          "paid": true,
+          "editing": false,
+          "price": ""
+        },
+        "10.00 - 11.00": {
+          "name": "veronica amadeta",
+          "paid": true,
+          "editing": false,
+          "price": ""
+        },
+        "11.00 - 12.00": {
+          "name": "Azkar",
+          "paid": true
+        },
+        "12.00 - 13.00": {
+          "name": "Azkar",
+          "paid": true
+        },
+        "13.00 - 14.00": {
+          "name": "Azkar",
+          "paid": true
+        },
+        "14.00 - 15.00": {
+          "name": "adhes",
+          "paid": true
+        },
+        "15.00 - 16.00": {
+          "name": "Fabian",
+          "paid": true,
+          "editing": false,
+          "price": ""
+        },
+        "16.00 - 17.00": {
+          "name": "Fabian",
+          "paid": true,
+          "editing": false,
+          "price": ""
+        },
+        "17.00 - 18.00": {
+          "name": "",
+          "paid": false,
+          "editing": false,
+          "price": ""
+        },
+        "18.00 - 19.00": {
+          "name": "Wahid",
+          "paid": true
+        },
+        "19.00 - 20.00": {
+          "name": "Wahid",
+          "paid": true
+        },
+        "20.00 - 21.00": {
+          "name": "Wahid",
+          "paid": true
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "Close Order",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "Closer Oder",
+          "paid": false
+        }
+      },
+      "studio2": {
+        "08.00 - 09.00": {
+          "name": "Milan",
+          "paid": true,
+          "editing": false,
+          "price": "105.000"
+        },
+        "09.00 - 10.00": {
+          "name": "Milan",
+          "paid": true,
+          "editing": false
+        },
+        "10.00 - 11.00": {
+          "name": "Nusa Inshany ",
+          "paid": true
+        },
+        "11.00 - 12.00": {
+          "name": "Nusa Inshany ",
+          "paid": true
+        },
+        "12.00 - 13.00": {
+          "name": "Nusa Inshany ",
+          "paid": true
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "Long",
+          "paid": true,
+          "editing": false,
+          "price": ""
+        },
+        "15.00 - 16.00": {
+          "name": "Long",
+          "paid": true,
+          "editing": false,
+          "price": ""
+        },
+        "16.00 - 17.00": {
+          "name": "Dennis",
+          "paid": true,
+          "editing": false,
+          "price": ""
+        },
+        "17.00 - 18.00": {
+          "name": "Dennis",
+          "paid": true,
+          "editing": false,
+          "price": ""
+        },
+        "18.00 - 19.00": {
+          "name": "Necomancer",
+          "paid": true,
+          "editing": false,
+          "price": ""
+        },
+        "19.00 - 20.00": {
+          "name": "Necomancer",
+          "paid": true,
+          "editing": false,
+          "price": ""
+        },
+        "20.00 - 21.00": {
+          "name": "BBTS",
+          "paid": true
+        },
+        "21.00 - 22.00": {
+          "name": "BBTS",
+          "paid": true
+        },
+        "22.00 - 23.00": {
+          "name": "close order",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "les": [
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        }
+      ]
+    },
+    "22": {
+      "studio1": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "Rizqi",
+          "paid": true
+        },
+        "10.00 - 11.00": {
+          "name": "Rizqi",
+          "paid": true
+        },
+        "11.00 - 12.00": {
+          "name": "Rise Orchestra",
+          "paid": true
+        },
+        "12.00 - 13.00": {
+          "name": "Rise Orchestra",
+          "paid": true
+        },
+        "13.00 - 14.00": {
+          "name": "Ara",
+          "paid": true
+        },
+        "14.00 - 15.00": {
+          "name": "Ara",
+          "paid": true
+        },
+        "15.00 - 16.00": {
+          "name": "Nusa Inshany ",
+          "paid": true
+        },
+        "16.00 - 17.00": {
+          "name": "Nusa Inshany ",
+          "paid": true
+        },
+        "17.00 - 18.00": {
+          "name": "Nusa Inshany ",
+          "paid": true
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "YPC (resch)",
+          "paid": true,
+          "editing": false
+        },
+        "20.00 - 21.00": {
+          "name": "YPC (resch)",
+          "paid": true,
+          "editing": false
+        },
+        "21.00 - 22.00": {
+          "name": "GBKP Yogya",
+          "paid": true
+        },
+        "22.00 - 23.00": {
+          "name": "GBKP Yogya",
+          "paid": true
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "studio2": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "Akhtar ",
+          "paid": true,
+          "editing": false,
+          "price": ""
+        },
+        "11.00 - 12.00": {
+          "name": "Akhtar ",
+          "paid": true,
+          "editing": false,
+          "price": ""
+        },
+        "12.00 - 13.00": {
+          "name": "Akhtar ",
+          "paid": true
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "Bara",
+          "paid": true
+        },
+        "15.00 - 16.00": {
+          "name": "Bara",
+          "paid": true
+        },
+        "16.00 - 17.00": {
+          "name": "Caca",
+          "paid": true
+        },
+        "17.00 - 18.00": {
+          "name": "Caca",
+          "paid": true
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "",
+          "paid": false
+        },
+        "20.00 - 21.00": {
+          "name": "Nafathera",
+          "paid": true
+        },
+        "21.00 - 22.00": {
+          "name": "Nafathera",
+          "paid": true
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "les": [
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        }
+      ]
+    },
+    "23": {
+      "studio1": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "",
+          "paid": false
+        },
+        "16.00 - 17.00": {
+          "name": "",
+          "paid": false
+        },
+        "17.00 - 18.00": {
+          "name": "CPS",
+          "paid": true,
+          "editing": false,
+          "price": ""
+        },
+        "18.00 - 19.00": {
+          "name": "CPS",
+          "paid": true,
+          "editing": false,
+          "price": ""
+        },
+        "19.00 - 20.00": {
+          "name": "Nafathera",
+          "paid": true
+        },
+        "20.00 - 21.00": {
+          "name": "Nafathera",
+          "paid": true
+        },
+        "21.00 - 22.00": {
+          "name": "Zephter",
+          "paid": true
+        },
+        "22.00 - 23.00": {
+          "name": "Zephter",
+          "paid": true
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "studio2": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "Red Cloud",
+          "paid": true
+        },
+        "15.00 - 16.00": {
+          "name": "Red Cloud",
+          "paid": true
+        },
+        "16.00 - 17.00": {
+          "name": "Ribka",
+          "paid": true
+        },
+        "17.00 - 18.00": {
+          "name": "Ribka",
+          "paid": true
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "",
+          "paid": false
+        },
+        "20.00 - 21.00": {
+          "name": "",
+          "paid": false
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "les": [
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        }
+      ]
+    },
+    "24": {
+      "studio1": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "iza",
+          "paid": true
+        },
+        "12.00 - 13.00": {
+          "name": "iza",
+          "paid": true
+        },
+        "13.00 - 14.00": {
+          "name": "Kak Nanda",
+          "paid": true
+        },
+        "14.00 - 15.00": {
+          "name": "Kak Nanda",
+          "paid": true
+        },
+        "15.00 - 16.00": {
+          "name": "40 Sunday",
+          "paid": true
+        },
+        "16.00 - 17.00": {
+          "name": "40 Sunday",
+          "paid": true
+        },
+        "17.00 - 18.00": {
+          "name": "FMF ZFEST",
+          "paid": true
+        },
+        "18.00 - 19.00": {
+          "name": "FMF ZFEST",
+          "paid": true
+        },
+        "19.00 - 20.00": {
+          "name": "Daniel Ary Kristianto",
+          "paid": true
+        },
+        "20.00 - 21.00": {
+          "name": "Daniel Ary Kristianto",
+          "paid": true
+        },
+        "21.00 - 22.00": {
+          "name": " GBKP Yogya",
+          "paid": true
+        },
+        "22.00 - 23.00": {
+          "name": " GBKP Yogya",
+          "paid": true
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "studio2": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "Malik",
+          "paid": true
+        },
+        "15.00 - 16.00": {
+          "name": "Malik",
+          "paid": true
+        },
+        "16.00 - 17.00": {
+          "name": "Miko",
+          "paid": true
+        },
+        "17.00 - 18.00": {
+          "name": "Miko",
+          "paid": true
+        },
+        "18.00 - 19.00": {
+          "name": "Cinta",
+          "paid": true
+        },
+        "19.00 - 20.00": {
+          "name": "Cinta",
+          "paid": true
+        },
+        "20.00 - 21.00": {
+          "name": " GBKP Yogya",
+          "paid": true,
+          "editing": false,
+          "price": ""
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false,
+          "editing": false,
+          "price": ""
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false,
+          "editing": false,
+          "price": ""
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "les": [
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        }
+      ]
+    },
+    "25": {
+      "studio1": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": " Revelry",
+          "paid": true
+        },
+        "10.00 - 11.00": {
+          "name": " Revelry",
+          "paid": true
+        },
+        "11.00 - 12.00": {
+          "name": "THE SUPERFUN",
+          "paid": true
+        },
+        "12.00 - 13.00": {
+          "name": "THE SUPERFUN",
+          "paid": true
+        },
+        "13.00 - 14.00": {
+          "name": "Adis",
+          "paid": true
+        },
+        "14.00 - 15.00": {
+          "name": "Adis",
+          "paid": true
+        },
+        "15.00 - 16.00": {
+          "name": "Echo Phantom",
+          "paid": true
+        },
+        "16.00 - 17.00": {
+          "name": "Echo Phantom",
+          "paid": true
+        },
+        "17.00 - 18.00": {
+          "name": "JSC",
+          "paid": true
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false,
+          "editing": false,
+          "price": ""
+        },
+        "19.00 - 20.00": {
+          "name": "Tommy Kaloka",
+          "paid": true,
+          "editing": false,
+          "price": ""
+        },
+        "20.00 - 21.00": {
+          "name": "Tommy Kaloka",
+          "paid": true,
+          "editing": false,
+          "price": ""
+        },
+        "21.00 - 22.00": {
+          "name": "Gereja Toraja",
+          "paid": true
+        },
+        "22.00 - 23.00": {
+          "name": "Gereja Toraja",
+          "paid": true
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "studio2": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "sridamar jati",
+          "paid": true
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "Maria",
+          "paid": true
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false,
+          "editing": false,
+          "price": ""
+        },
+        "15.00 - 16.00": {
+          "name": "",
+          "paid": false,
+          "editing": false,
+          "price": ""
+        },
+        "16.00 - 17.00": {
+          "name": "Miko",
+          "paid": true
+        },
+        "17.00 - 18.00": {
+          "name": "Miko",
+          "paid": true
+        },
+        "18.00 - 19.00": {
+          "name": "Atap Langit",
+          "paid": true,
+          "editing": false,
+          "price": ""
+        },
+        "19.00 - 20.00": {
+          "name": "Atap Langit",
+          "paid": true,
+          "editing": false,
+          "price": ""
+        },
+        "20.00 - 21.00": {
+          "name": "AmosKA",
+          "paid": true
+        },
+        "21.00 - 22.00": {
+          "name": "AmosKA",
+          "paid": true
+        },
+        "22.00 - 23.00": {
+          "name": "AmosKA",
+          "paid": true
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "les": [
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        }
+      ]
+    },
+    "26": {
+      "studio1": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "Lovavole",
+          "paid": true
+        },
+        "12.00 - 13.00": {
+          "name": "Lovavole",
+          "paid": true
+        },
+        "13.00 - 14.00": {
+          "name": "LUMOS ",
+          "paid": true
+        },
+        "14.00 - 15.00": {
+          "name": "LUMOS ",
+          "paid": true
+        },
+        "15.00 - 16.00": {
+          "name": "KN YK",
+          "paid": true
+        },
+        "16.00 - 17.00": {
+          "name": "KN YK",
+          "paid": true
+        },
+        "17.00 - 18.00": {
+          "name": "Miko",
+          "paid": true
+        },
+        "18.00 - 19.00": {
+          "name": "Miko",
+          "paid": true
+        },
+        "19.00 - 20.00": {
+          "name": "Tkoos",
+          "paid": true
+        },
+        "20.00 - 21.00": {
+          "name": "Tkoos",
+          "paid": true
+        },
+        "21.00 - 22.00": {
+          "name": "Tkoos",
+          "paid": true
+        },
+        "22.00 - 23.00": {
+          "name": "Tkoos",
+          "paid": true
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "studio2": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "Pmk hukum",
+          "paid": true
+        },
+        "13.00 - 14.00": {
+          "name": "Pmk hukum",
+          "paid": true
+        },
+        "14.00 - 15.00": {
+          "name": "Ayom",
+          "paid": true
+        },
+        "15.00 - 16.00": {
+          "name": "Ayom",
+          "paid": true
+        },
+        "16.00 - 17.00": {
+          "name": "Sandra",
+          "paid": true
+        },
+        "17.00 - 18.00": {
+          "name": "Sandra",
+          "paid": true
+        },
+        "18.00 - 19.00": {
+          "name": "Blueband",
+          "paid": true
+        },
+        "19.00 - 20.00": {
+          "name": "Blueband",
+          "paid": true
+        },
+        "20.00 - 21.00": {
+          "name": "",
+          "paid": false
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "les": [
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        }
+      ]
+    },
+    "27": {
+      "studio1": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "Raffi",
+          "paid": true
+        },
+        "14.00 - 15.00": {
+          "name": "Raffi",
+          "paid": true
+        },
+        "15.00 - 16.00": {
+          "name": "Raffi",
+          "paid": true
+        },
+        "16.00 - 17.00": {
+          "name": "Raffi",
+          "paid": true
+        },
+        "17.00 - 18.00": {
+          "name": "Alif",
+          "paid": true
+        },
+        "18.00 - 19.00": {
+          "name": "Alif",
+          "paid": true
+        },
+        "19.00 - 20.00": {
+          "name": "Yessa",
+          "paid": false
+        },
+        "20.00 - 21.00": {
+          "name": "Yessa",
+          "paid": false
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "studio2": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "Dane",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "Dane",
+          "paid": false
+        },
+        "16.00 - 17.00": {
+          "name": "Sandra",
+          "paid": true
+        },
+        "17.00 - 18.00": {
+          "name": "Sandra",
+          "paid": true
+        },
+        "18.00 - 19.00": {
+          "name": "ION Band",
+          "paid": true
+        },
+        "19.00 - 20.00": {
+          "name": "ION Band",
+          "paid": true
+        },
+        "20.00 - 21.00": {
+          "name": "jati",
+          "paid": true
+        },
+        "21.00 - 22.00": {
+          "name": "jati",
+          "paid": true
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "les": [
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        }
+      ]
+    },
+    "28": {
+      "studio1": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "Amira ",
+          "paid": false
+        },
+        "16.00 - 17.00": {
+          "name": "Amira ",
+          "paid": false
+        },
+        "17.00 - 18.00": {
+          "name": "Amira ",
+          "paid": false
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "",
+          "paid": false
+        },
+        "20.00 - 21.00": {
+          "name": "",
+          "paid": false
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "studio2": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "dr. Andhiko",
+          "paid": true
+        },
+        "11.00 - 12.00": {
+          "name": "dr. Andhiko",
+          "paid": true
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "",
+          "paid": false
+        },
+        "16.00 - 17.00": {
+          "name": "",
+          "paid": false
+        },
+        "17.00 - 18.00": {
+          "name": "",
+          "paid": false
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "",
+          "paid": false
+        },
+        "20.00 - 21.00": {
+          "name": "",
+          "paid": false
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "les": [
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        }
+      ]
+    },
+    "29": {
+      "studio1": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "",
+          "paid": false
+        },
+        "16.00 - 17.00": {
+          "name": "close",
+          "paid": false
+        },
+        "17.00 - 18.00": {
+          "name": "close ",
+          "paid": false
+        },
+        "18.00 - 19.00": {
+          "name": "close ",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "close ",
+          "paid": false
+        },
+        "20.00 - 21.00": {
+          "name": "close ",
+          "paid": false
+        },
+        "21.00 - 22.00": {
+          "name": "close ",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "close ",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "close ",
+          "paid": false
+        }
+      },
+      "studio2": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "",
+          "paid": false
+        },
+        "16.00 - 17.00": {
+          "name": "close ",
+          "paid": false
+        },
+        "17.00 - 18.00": {
+          "name": "close ",
+          "paid": false
+        },
+        "18.00 - 19.00": {
+          "name": "close ",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "close ",
+          "paid": false
+        },
+        "20.00 - 21.00": {
+          "name": "close ",
+          "paid": false
+        },
+        "21.00 - 22.00": {
+          "name": "close ",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "close ",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "close ",
+          "paid": false
+        }
+      },
+      "les": [
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        }
+      ]
+    },
+    "30": {
+      "studio1": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "",
+          "paid": false
+        },
+        "16.00 - 17.00": {
+          "name": "",
+          "paid": false
+        },
+        "17.00 - 18.00": {
+          "name": "",
+          "paid": false
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "",
+          "paid": false
+        },
+        "20.00 - 21.00": {
+          "name": "",
+          "paid": false
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "studio2": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "",
+          "paid": false
+        },
+        "16.00 - 17.00": {
+          "name": "",
+          "paid": false
+        },
+        "17.00 - 18.00": {
+          "name": "",
+          "paid": false
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "",
+          "paid": false
+        },
+        "20.00 - 21.00": {
+          "name": "",
+          "paid": false
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "les": [
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        }
+      ]
+    },
+    "31": {
+      "studio1": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "",
+          "paid": false
+        },
+        "16.00 - 17.00": {
+          "name": "",
+          "paid": false
+        },
+        "17.00 - 18.00": {
+          "name": "",
+          "paid": false
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "",
+          "paid": false
+        },
+        "20.00 - 21.00": {
+          "name": "",
+          "paid": false
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "studio2": {
+        "08.00 - 09.00": {
+          "name": "",
+          "paid": false
+        },
+        "09.00 - 10.00": {
+          "name": "",
+          "paid": false
+        },
+        "10.00 - 11.00": {
+          "name": "",
+          "paid": false
+        },
+        "11.00 - 12.00": {
+          "name": "",
+          "paid": false
+        },
+        "12.00 - 13.00": {
+          "name": "",
+          "paid": false
+        },
+        "13.00 - 14.00": {
+          "name": "",
+          "paid": false
+        },
+        "14.00 - 15.00": {
+          "name": "",
+          "paid": false
+        },
+        "15.00 - 16.00": {
+          "name": "",
+          "paid": false
+        },
+        "16.00 - 17.00": {
+          "name": "",
+          "paid": false
+        },
+        "17.00 - 18.00": {
+          "name": "",
+          "paid": false
+        },
+        "18.00 - 19.00": {
+          "name": "",
+          "paid": false
+        },
+        "19.00 - 20.00": {
+          "name": "",
+          "paid": false
+        },
+        "20.00 - 21.00": {
+          "name": "",
+          "paid": false
+        },
+        "21.00 - 22.00": {
+          "name": "",
+          "paid": false
+        },
+        "22.00 - 23.00": {
+          "name": "",
+          "paid": false
+        },
+        "23.00 - 24.00": {
+          "name": "",
+          "paid": false
+        }
+      },
+      "les": [
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        },
+        {
+          "name": "",
+          "room": "",
+          "hours": "",
+          "cost": "",
+          "paid": false
+        }
+      ]
+    }
+  },
+  "holidays": {
+    "1": true,
+    "8": true,
+    "15": true,
+    "22": true,
+    "29": true
+  },
+  "exportDate": "2026-11-26T11:25:20.306Z"
+}

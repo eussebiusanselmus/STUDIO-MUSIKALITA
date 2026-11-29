@@ -1,0 +1,1454 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Booking Studio & Ruang Les Musikalita</title>
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- html2canvas untuk export JPG Nota -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <style>
+        html, body {
+            height: 100vh;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            font-size: 0.95rem; 
+            overflow: hidden;
+        }
+        .container-fluid {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 6px 12px;
+        }
+        .table th, .table td {
+            padding: 0.2rem 0.35rem !important;
+            vertical-align: middle;
+        }
+        /* Garis sekat tebal per 2 jam */
+        .block-divider td {
+            border-bottom: 3px solid #212529 !important;
+        }
+        .editable-input {
+            border: 1px solid transparent;
+            background: transparent;
+            width: 100%;
+            padding: 2px 5px;
+            font-size: 0.95rem;
+            border-radius: 4px;
+            transition: all 0.2s;
+        }
+        .editable-input:hover {
+            border-color: #ced4da;
+            background: #fff;
+        }
+        .editable-input:focus {
+            border-color: #86b7fe;
+            background: #fff;
+            outline: 0;
+            box-shadow: 0 0 0 0.15rem rgba(13, 110, 253, 0.25);
+        }
+        .status-paid {
+            background-color: #d1e7dd !important;
+        }
+        .status-unpaid {
+            background-color: #f8d7da !important;
+        }
+        .date-bar {
+            display: flex;
+            gap: 3px;
+            overflow-x: auto;
+            white-space: nowrap;
+            padding-bottom: 3px;
+        }
+        .date-btn {
+            background-color: #ffffff;
+            border: 1px solid #ced4da;
+            color: #333;
+            font-size: 0.85rem;
+            font-weight: bold;
+            padding: 2px 8px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .date-btn:hover {
+            background-color: #e9ecef;
+        }
+        .date-btn.active {
+            background-color: #0d6efd;
+            color: white;
+            border-color: #0d6efd;
+        }
+        .date-btn.holiday {
+            background-color: #dc3545 !important;
+            color: white !important;
+            border-color: #dc3545 !important;
+        }
+        .date-btn.recap-btn {
+            background-color: #198754 !important;
+            color: white !important;
+            border-color: #198754 !important;
+        }
+        .card-header {
+            font-size: 1rem;
+        }
+        /* Modal Template Nota untuk di-export ke JPG */
+        #invoiceModal {
+            display: none;
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0,0,0,0.6);
+            z-index: 9999;
+            justify-content: center;
+            align-items: center;
+        }
+        .invoice-card {
+            background: #ffffff;
+            width: 440px;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+        /* Modal Preview & Copy Teks Share Jadwal */
+        #shareTextModal {
+            display: none;
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0,0,0,0.6);
+            z-index: 9999;
+            justify-content: center;
+            align-items: center;
+        }
+        .share-text-card {
+            background: #ffffff;
+            width: 480px;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+        /* Modal Pop-up Alarm Besar */
+        #alarmModal {
+            display: none;
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0, 0, 0, 0.85);
+            z-index: 99999;
+            justify-content: center;
+            align-items: center;
+        }
+        .alarm-card {
+            background: #fff3cd;
+            border: 4px solid #ffc107;
+            width: 520px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container-fluid">
+        <!-- Header & Opsi Bulan di Atas Tanggal -->
+        <div>
+            <div class="row align-items-center mb-1">
+                <div class="col-3">
+                    <h5 class="fw-bold text-primary m-0">🎵 Musikalita</h5>
+                </div>
+                <!-- Jam Digital di Tengah + Tombol Share Teks Jadwal di Sebelah Kanan Jam -->
+                <div class="col-6 text-center d-flex justify-content-center align-items-center gap-2">
+                    <span id="liveDay" class="badge bg-secondary text-white px-2 py-1 shadow-sm" style="font-size: 0.9rem;">Senin</span>
+                    <span id="liveClock" class="badge bg-dark text-warning px-3 py-1 shadow-sm" style="font-size: 1rem; letter-spacing: 1px;">00:00:00</span>
+                    <button class="btn btn-success btn-sm fw-bold py-1 px-2 shadow-sm" style="font-size: 0.75rem;" onclick="openShareTextModal()">📤 Share Jadwal (Teks)</button>
+                </div>
+                <!-- Opsi Pemilihan Bulan & Tahun + Tombol Sidebar Backup -->
+                <div class="col-3 text-end d-flex justify-content-end align-items-center gap-1">
+                    <select id="monthSelect" class="form-select form-select-sm fw-bold text-primary py-0 px-1" style="width: 100px; font-size: 0.75rem; height: 28px;" onchange="changeMonth()">
+                        <option value="0">Januari</option>
+                        <option value="1">Februari</option>
+                        <option value="2">Maret</option>
+                        <option value="3">April</option>
+                        <option value="4">Mei</option>
+                        <option value="5">Juni</option>
+                        <option value="6">Juli</option>
+                        <option value="7">Agustus</option>
+                        <option value="8">September</option>
+                        <option value="9">Oktober</option>
+                        <option value="10">November</option>
+                        <option value="11">Desember</option>
+                    </select>
+                    <select id="yearSelect" class="form-select form-select-sm fw-bold text-primary py-0 px-1" style="width: 70px; font-size: 0.75rem; height: 28px;" onchange="changeMonth()">
+                        <option value="2026">2026</option>
+                        <option value="2027">2027</option>
+                        <option value="2028">2028</option>
+                    </select>
+                    <button class="btn btn-outline-secondary btn-sm py-0 px-2" style="font-size: 0.75rem; height: 28px;" data-bs-toggle="offcanvas" data-bs-target="#backupSidebar" title="Menu Backup & Restore">⚙️</button>
+                </div>
+            </div>
+
+            <!-- Baris Tombol Tanggal 1 - 31 + Tombol Rekap Bulanan -->
+            <div class="card border-0 shadow-sm p-2 mb-1 bg-white">
+                <div class="d-flex justify-content-between align-items-center mb-1 px-1">
+                    <span id="activeDateStatus" class="fw-bold text-secondary" style="font-size: 0.8rem;">Pilih Tanggal:</span>
+                    <small class="text-muted" style="font-size: 0.75rem;">(Klik Kanan tanggal untuk Tanggal Merah | Klik "Rekap Bulan Ini" untuk lihat laporan)</small>
+                </div>
+                <div class="date-bar" id="dateBarContainer"></div>
+            </div>
+        </div>
+
+        <!-- CONTAINER UTAMA: TAMPILAN HARIAN ATAU REKAP BULANAN -->
+        <div id="dailyViewContainer" class="row g-2 flex-grow-1 pb-1">
+            
+            <!-- STUDIO 1 -->
+            <div class="col-md-4 d-flex flex-column">
+                <div class="card border-0 shadow-sm flex-grow-1 d-flex flex-column">
+                    <div class="card-header bg-primary text-white py-1 px-2 d-flex justify-content-between align-items-center">
+                        <span class="fw-bold">Studio 1 <small class="fw-normal opacity-75">(Sekat Ganjil)</small></span>
+                        <button class="btn btn-outline-light btn-sm py-0 px-2" style="font-size: 0.75rem;" onclick="resetStudio('1')">Reset</button>
+                    </div>
+                    <div class="card-body p-0 flex-grow-1 d-flex flex-column">
+                        <div class="table-responsive flex-grow-1" style="max-height: calc(100vh - 210px); overflow-y: auto;">
+                            <table class="table table-bordered mb-0" id="tableStudio1">
+                                <thead class="table-dark text-center sticky-top">
+                                    <tr>
+                                        <th style="width: 20%;">Jam</th>
+                                        <th style="width: 30%;">Nama</th>
+                                        <th style="width: 26%;">Harga</th>
+                                        <th style="width: 8%;">✓</th>
+                                        <th style="width: 16%;">Aksi</th>
+                                    </tr>
+                                </thead>
+                                <tbody></tbody>
+                            </table>
+                        </div>
+                        <div class="bg-dark text-white p-1 px-2 d-flex justify-content-between align-items-center fw-bold" style="font-size: 0.95rem;">
+                            <span>Total S1 (Lunas):</span>
+                            <span id="totalStudio1" class="text-warning">Rp 0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- STUDIO 2 -->
+            <div class="col-md-4 d-flex flex-column">
+                <div class="card border-0 shadow-sm flex-grow-1 d-flex flex-column">
+                    <div class="card-header bg-success text-white py-1 px-2 d-flex justify-content-between align-items-center">
+                        <span class="fw-bold">Studio 2 <small class="fw-normal opacity-75">(Sekat Genap)</small></span>
+                        <button class="btn btn-outline-light btn-sm py-0 px-2" style="font-size: 0.75rem;" onclick="resetStudio('2')">Reset</button>
+                    </div>
+                    <div class="card-body p-0 flex-grow-1 d-flex flex-column">
+                        <div class="table-responsive flex-grow-1" style="max-height: calc(100vh - 210px); overflow-y: auto;">
+                            <table class="table table-bordered mb-0" id="tableStudio2">
+                                <thead class="table-dark text-center sticky-top">
+                                    <tr>
+                                        <th style="width: 20%;">Jam</th>
+                                        <th style="width: 30%;">Nama</th>
+                                        <th style="width: 26%;">Harga</th>
+                                        <th style="width: 8%;">✓</th>
+                                        <th style="width: 16%;">Aksi</th>
+                                    </tr>
+                                </thead>
+                                <tbody></tbody>
+                            </table>
+                        </div>
+                        <div class="bg-dark text-white p-1 px-2 d-flex justify-content-between align-items-center fw-bold" style="font-size: 0.95rem;">
+                            <span>Total S2 (Lunas):</span>
+                            <span id="totalStudio2" class="text-warning">Rp 0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RUANG LES & REKAP -->
+            <div class="col-md-4 d-flex flex-column gap-2">
+                
+                <!-- RUANG LES -->
+                <div class="card border-0 shadow-sm flex-grow-1 d-flex flex-column" style="height: 52%;">
+                    <div class="card-header bg-warning text-dark py-1 px-2 d-flex justify-content-between align-items-center">
+                        <span class="fw-bold">Ruang Les</span>
+                        <button class="btn btn-outline-dark btn-sm py-0 px-2" style="font-size: 0.75rem;" onclick="resetLes()">Reset</button>
+                    </div>
+                    <div class="card-body p-0 flex-grow-1 d-flex flex-column">
+                        <div class="table-responsive flex-grow-1" style="overflow-y: auto;">
+                            <table class="table table-bordered mb-0" id="tableLes">
+                                <thead class="table-dark text-center sticky-top">
+                                    <tr>
+                                        <th style="width: 30%;">Nama</th>
+                                        <th style="width: 24%;">Ruang</th>
+                                        <th style="width: 16%;">Jam</th>
+                                        <th style="width: 20%;">Biaya</th>
+                                        <th style="width: 10%;">✓</th>
+                                    </tr>
+                                </thead>
+                                <tbody></tbody>
+                            </table>
+                        </div>
+                        <div class="bg-dark text-white p-1 px-2 d-flex justify-content-between align-items-center fw-bold" style="font-size: 0.95rem;">
+                            <span>Total Les (Lunas):</span>
+                            <span id="totalLes" class="text-warning">Rp 0</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- REKAP PENDAPATAN -->
+                <div class="card border-0 shadow-sm d-flex flex-column bg-white" style="height: 44%;">
+                    <div class="card-header bg-dark text-white py-1 px-2 text-center">
+                        <span class="fw-bold">💰 Rekap Pendapatan Lunas</span>
+                    </div>
+                    <div class="card-body p-2 d-flex flex-column justify-content-between">
+                        <ul class="list-group list-group-flush mb-1">
+                            <li class="list-group-item d-flex justify-content-between align-items-center py-1 px-1">
+                                <span>Studio 1 (Lunas):</span>
+                                <strong id="recapS1" class="text-primary">Rp 0</strong>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-center py-1 px-1">
+                                <span>Studio 2 (Lunas):</span>
+                                <strong id="recapS2" class="text-success">Rp 0</strong>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-center py-1 px-1">
+                                <span>Ruang Les (Lunas):</span>
+                                <strong id="recapLes" class="text-warning">Rp 0</strong>
+                            </li>
+                        </ul>
+                        <div class="card bg-primary text-white p-1 text-center shadow-sm">
+                            <span style="font-size: 0.7rem;" class="text-uppercase fw-bold">Total Pendapatan Masuk (Lunas)</span>
+                            <h5 id="grandTotal" class="fw-bold m-0 text-warning" style="font-size: 1.15rem;">Rp 0</h5>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- TAMPILAN HALAMAN REKAP BULANAN -->
+        <div id="monthlyViewContainer" class="flex-grow-1 pb-1" style="display: none; flex-direction: column;">
+            <div class="card border-0 shadow-sm flex-grow-1 d-flex flex-column bg-white">
+                <div class="card-header bg-success text-white py-2 px-3 d-flex justify-content-between align-items-center">
+                    <span class="fw-bold" id="monthlyReportTitle">📊 Laporan Pendapatan Bulan Ini</span>
+                    <button class="btn btn-light btn-sm fw-bold text-success py-1 px-3" onclick="exportToExcel()">📥 Export ke Excel (.xls)</button>
+                </div>
+                <div class="card-body p-2 d-flex flex-column flex-grow-1" style="overflow-y: auto;">
+                    <div class="table-responsive flex-grow-1">
+                        <table class="table table-bordered table-striped align-middle mb-0" id="monthlyReportTable">
+                            <thead class="table-dark text-center sticky-top">
+                                <tr>
+                                    <th style="width: 10%;">Tanggal</th>
+                                    <th style="width: 15%;">Studio 1 (Lunas)</th>
+                                    <th style="width: 15%;">Studio 2 (Lunas)</th>
+                                    <th style="width: 15%;">Ruang Les (Lunas)</th>
+                                    <th style="width: 20%;">Total Harian</th>
+                                    <th style="width: 25%;">Keterangan</th>
+                                </tr>
+                            </thead>
+                            <tbody></tbody>
+                            <tfoot class="table-secondary fw-bold text-center sticky-bottom">
+                                <tr>
+                                    <td>TOTAL KESELURUHAN</td>
+                                    <td id="monthTotalS1" class="text-primary text-end">Rp 0</td>
+                                    <td id="monthTotalS2" class="text-success text-end">Rp 0</td>
+                                    <td id="monthTotalLes" class="text-warning text-end">Rp 0</td>
+                                    <td id="monthGrandTotal" class="text-danger text-end" style="font-size: 1.15rem;">Rp 0</td>
+                                    <td class="text-center text-dark">PENDAPATAN BULAN INI</td>
+                                </tr>
+                            </tfoot>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- SIDEBAR BACKUP & RESTORE (OFFCANVAS) -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="backupSidebar" aria-labelledby="backupSidebarLabel">
+        <div class="offcanvas-header bg-dark text-white">
+            <h5 class="offcanvas-title" id="backupSidebarLabel">⚙️ Backup & Restore Data</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column gap-3">
+            <div class="card bg-light border-0 p-3 shadow-sm">
+                <h6 class="fw-bold text-primary mb-2">📥 Download Cadangan (JSON)</h6>
+                <p class="text-muted small mb-3">Simpan seluruh data jadwal, tanggal merah, dan rekap bulan ini ke file komputer Anda.</p>
+                <button class="btn btn-primary fw-bold" onclick="downloadJSONBackup()">Download File JSON</button>
+            </div>
+
+            <div class="card bg-light border-0 p-3 shadow-sm">
+                <h6 class="fw-bold text-success mb-2">📤 Upload & Restore (JSON)</h6>
+                <p class="text-muted small mb-3">Pulihkan data dari file cadangan JSON yang pernah Anda simpan sebelumnya.</p>
+                <input type="file" id="jsonFileInput" class="form-control form-control-sm mb-2" accept=".json">
+                <button class="btn btn-success fw-bold" onclick="uploadJSONRestore()">Upload & Terapkan Data</button>
+            </div>
+
+            <div class="mt-auto text-center text-muted small">
+                <p class="mb-0">Musikalita Studio Management System</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Pop-up Alarm Besar & Wajib Tutup -->
+    <div id="alarmModal">
+        <div class="alarm-card">
+            <h2 id="alarmTitle" class="fw-bold text-danger mb-2">🚨 PERINGATAN STUDIO</h2>
+            <hr>
+            <h4 id="alarmStudioName" class="fw-bold text-primary mb-2">Studio 1</h4>
+            <p id="alarmClientName" class="fs-6 fw-bold text-secondary mb-2">Pemesan: -</p>
+            <p id="alarmMessage" class="fs-5 fw-bold text-dark mb-4">Sesi booking akan segera dimulai!</p>
+            <button class="btn btn-danger btn-lg px-5 fw-bold shadow" onclick="stopAlarm()">Matikan Alarm & Tutup</button>
+        </div>
+    </div>
+
+    <!-- Template Nota untuk Cetak JPG -->
+    <div id="invoiceModal">
+        <div class="invoice-card" id="invoiceContent">
+            <div class="text-center border-bottom pb-2 mb-3">
+                <h3 class="fw-bold text-primary m-0" style="letter-spacing: 1px;">MUSIKALITA STUDIO</h3>
+                <small class="text-muted">Music Course & Studio</small>
+                <hr class="my-2">
+                <h5 class="fw-bold m-0 text-dark" id="invTitle">NOTA PEMBAYARAN</h5>
+            </div>
+            <div class="mb-3" style="font-size: 0.9rem;">
+                <table class="w-100">
+                    <tr><td><strong>Tanggal:</strong></td><td id="invDate" class="text-end"></td></tr>
+                    <tr><td><strong>Studio / Layanan:</strong></td><td id="invStudio" class="text-end"></td></tr>
+                    <tr><td><strong>Nama Pemesan:</strong></td><td id="invName" class="text-end"></td></tr>
+                    <tr><td><strong>Waktu / Jam:</strong></td><td id="invTime" class="text-end"></td></tr>
+                </table>
+            </div>
+            <hr>
+            <div class="d-flex justify-content-between fw-bold mb-3" style="font-size: 1.1rem;">
+                <span id="invTotalLabel">Total Pembayaran:</span>
+                <span id="invPrice" class="text-primary"></span>
+            </div>
+            <hr class="my-2">
+            <div class="text-center text-muted" style="font-size: 0.8rem;">
+                <p class="mb-1">instagram : @musikalita</p>
+                <p class="mb-2">whatsapp : 08978773587</p>
+                <small class="text-secondary">Terima kasih atas kunjungan Anda di Musikalita!</small>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Preview & Copy Teks Share Jadwal -->
+    <div id="shareTextModal">
+        <div class="share-text-card">
+            <div class="d-flex justify-content-between align-items-center mb-2">
+                <h5 class="fw-bold text-primary m-0">📤 Format Teks Share Jadwal</h5>
+                <button type="button" class="btn-close" onclick="closeShareTextModal()"></button>
+            </div>
+            <p class="text-muted small mb-2">Teks di bawah ini sudah otomatis memuat jam kosong (jam terisi otomatis dihapus):</p>
+            <textarea id="shareTextarea" class="form-control mb-3 font-monospace" rows="12" style="font-size: 0.85rem;"></textarea>
+            <div class="d-flex justify-content-end gap-2">
+                <button class="btn btn-secondary btn-sm" onclick="closeShareTextModal()">Tutup</button>
+                <button class="btn btn-primary btn-sm fw-bold px-4" onclick="copyShareText()">📋 Copy Teks</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS & Script Utama -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const timeSlots = [
+            "08.00 - 09.00", "09.00 - 10.00", "10.00 - 11.00", "11.00 - 12.00",
+            "12.00 - 13.00", "13.00 - 14.00", "14.00 - 15.00", "15.00 - 16.00",
+            "16.00 - 17.00", "17.00 - 18.00", "18.00 - 19.00", "19.00 - 20.00",
+            "20.00 - 21.00", "21.00 - 22.00", "22.00 - 23.00", "23.00 - 24.00"
+        ];
+
+        const monthNames = ["Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli", "Agustus", "September", "Oktober", "November", "Desember"];
+
+        const pricelist = {
+            "1": {
+                "biasa": { 1: 60000, 2: 100000, 3: 160000, 4: 200000 },
+                "libur": { 1: 75000, 2: 125000, 3: 200000, 4: 250000 }
+            },
+            "2": {
+                "biasa": { 1: 45000, 2: 75000, 3: 120000, 4: 150000 },
+                "libur": { 1: 60000, 2: 100000, 3: 160000, 4: 200000 }
+            }
+        };
+
+        let currentMonth = parseInt(localStorage.getItem('selectedMonth')) || new Date().getMonth();
+        let currentYear = parseInt(localStorage.getItem('selectedYear')) || new Date().getFullYear();
+        let activeDate = localStorage.getItem('activeDate_v25') || String(new Date().getDate());
+
+        document.getElementById('monthSelect').value = currentMonth;
+        document.getElementById('yearSelect').value = currentYear;
+
+        function getStorageKey() { return `masterData_${currentMonth}_${currentYear}`; }
+        function getHolidaysKey() { return `holidays_${currentMonth}_${currentYear}`; }
+
+        let masterData = JSON.parse(localStorage.getItem(getStorageKey())) || {};
+        let holidays = JSON.parse(localStorage.getItem(getHolidaysKey())) || {};
+
+        let triggeredAlarms = {};
+
+        function needsBlockDivider(studioId, slot) {
+            let endHour = parseInt(slot.split(" - ")[1].split(".")[0]);
+            if (endHour === 24) return false;
+            if (studioId === '1') {
+                return endHour % 2 === 1;
+            } else {
+                return endHour % 2 === 0;
+            }
+        }
+
+        function changeMonth() {
+            currentMonth = parseInt(document.getElementById('monthSelect').value);
+            currentYear = parseInt(document.getElementById('yearSelect').value);
+            localStorage.setItem('selectedMonth', currentMonth);
+            localStorage.setItem('selectedYear', currentYear);
+
+            masterData = JSON.parse(localStorage.getItem(getStorageKey())) || {};
+            holidays = JSON.parse(localStorage.getItem(getHolidaysKey())) || {};
+
+            renderDateBar();
+            renderAll();
+        }
+
+        function getDayData(dateNum) {
+            if (!masterData[dateNum]) {
+                masterData[dateNum] = {
+                    studio1: getDefaultStudioData(),
+                    studio2: getDefaultStudioData(),
+                    les: getDefaultLesData()
+                };
+            }
+            return masterData[dateNum];
+        }
+
+        function getDefaultStudioData() {
+            let data = {};
+            timeSlots.forEach(slot => { data[slot] = { name: "", price: "", editing: false, paid: false }; });
+            return data;
+        }
+
+        function getDefaultLesData() {
+            let data = [];
+            for (let i = 0; i < 10; i++) {
+                data.push({ name: "", room: "", hours: "", cost: "", paid: false });
+            }
+            return data;
+        }
+
+        function renderDateBar() {
+            let container = document.getElementById('dateBarContainer');
+            container.innerHTML = "";
+
+            // Hitung jumlah hari dalam bulan & tahun yang dipilih secara real
+            let daysInMonth = new Date(currentYear, currentMonth + 1, 0).getDate();
+
+            // Jika activeDate melebihi jumlah hari bulan ini, sesuaikan ke hari terakhir bulan tersebut
+            if (activeDate !== 'recap' && parseInt(activeDate) > daysInMonth) {
+                activeDate = String(daysInMonth);
+                localStorage.setItem('activeDate_v25', activeDate);
+            }
+
+            let realNow = new Date();
+            let isCurrentRealMonth = (realNow.getFullYear() === currentYear && realNow.getMonth() === currentMonth);
+            let realTodayDate = realNow.getDate();
+
+            for (let d = 1; d <= daysInMonth; d++) {
+                let btn = document.createElement('button');
+                let isTodayReal = (isCurrentRealMonth && realTodayDate === d);
+                
+                // Tambahkan indikator visual untuk hari ini (real-time today)
+                let todayClass = isTodayReal ? ' border border-warning border-3 shadow-sm' : '';
+                let todayBadge = isTodayReal ? ' ⭐' : '';
+
+                btn.className = `date-btn ${activeDate == d ? 'active' : ''} ${holidays[d] ? 'holiday' : ''}${todayClass}`;
+                btn.textContent = `Tgl ${d}${todayBadge}`;
+                
+                btn.onclick = () => {
+                    activeDate = String(d);
+                    localStorage.setItem('activeDate_v25', activeDate);
+                    renderDateBar();
+                    renderAll();
+                };
+
+                btn.oncontextmenu = (e) => {
+                    e.preventDefault();
+                    holidays[d] = !holidays[d];
+                    if (!holidays[d]) delete holidays[d];
+                    localStorage.setItem(getHolidaysKey(), JSON.stringify(holidays));
+                    renderDateBar();
+                    renderAll();
+                };
+
+                container.appendChild(btn);
+            }
+
+            let recapBtn = document.createElement('button');
+            recapBtn.className = `date-btn recap-btn ${activeDate === 'recap' ? 'active shadow' : ''}`;
+            recapBtn.innerHTML = `📊 Rekap Bulan Ini`;
+            recapBtn.onclick = () => {
+                activeDate = 'recap';
+                localStorage.setItem('activeDate_v25', activeDate);
+                renderDateBar();
+                renderAll();
+            };
+            container.appendChild(recapBtn);
+
+            let badge = document.getElementById('activeDateStatus');
+            if (activeDate === 'recap') {
+                badge.textContent = `📊 Menampilkan Laporan Rekapitulasi Bulan ${monthNames[currentMonth]} ${currentYear}`;
+            } else {
+                let isHoliday = holidays[activeDate];
+                badge.textContent = `📅 Tanggal ${activeDate} ${monthNames[currentMonth]} ${currentYear} (${isHoliday ? 'Tanggal Merah / Libur' : 'Hari Biasa'})`;
+            }
+        }
+
+        function calculateStudioPrice(studioId, duration, isHoliday) {
+            if (duration <= 0) return 0;
+            let dayType = isHoliday ? 'libur' : 'biasa';
+            let pTable = pricelist[studioId][dayType];
+            if (pTable[duration]) return pTable[duration];
+            let base4 = pTable[4];
+            let multiplier = Math.floor(duration / 4);
+            let remainder = duration % 4;
+            let total = multiplier * base4;
+            if (remainder > 0) total += pTable[remainder];
+            return total;
+        }
+
+        function calculateDayTotals(dateNum) {
+            let data = getDayData(dateNum);
+            let isHoliday = !!holidays[dateNum];
+
+            let s1Total = calculateStudioTableSum('1', data.studio1, isHoliday);
+            let s2Total = calculateStudioTableSum('2', data.studio2, isHoliday);
+            let lesTotal = 0;
+            data.les.forEach(item => {
+                if (item.name && item.name.trim() !== "" && item.paid) {
+                    lesTotal += parseFloat(item.cost) || 0;
+                }
+            });
+
+            return { s1: s1Total, s2: s2Total, les: lesTotal, total: s1Total + s2Total + lesTotal };
+        }
+
+        function calculateStudioTableSum(studioId, dbData, isHoliday) {
+            let groups = [];
+            let i = 0;
+            let grandTotal = 0;
+
+            while (i < timeSlots.length) {
+                let slot = timeSlots[i];
+                let item = dbData[slot] || { name: "", price: "", paid: false };
+                let name = item.name ? item.name.trim() : "";
+
+                if (name === "") {
+                    groups.push({ name: "", slots: [slot], count: 1, price: "", paid: false });
+                    i++;
+                } else {
+                    let currentGroup = { name: name, slots: [slot], count: 1, price: item.price, paid: item.paid };
+                    let j = i + 1;
+                    while (j < timeSlots.length) {
+                        let nextSlot = timeSlots[j];
+                        let nextItem = dbData[nextSlot] || { name: "", price: "", paid: false };
+                        let nextName = nextItem.name ? nextItem.name.trim() : "";
+                        if (nextName.toLowerCase() === name.toLowerCase()) {
+                            currentGroup.slots.push(nextSlot);
+                            currentGroup.count++;
+                            j++;
+                        } else {
+                            break;
+                        }
+                    }
+                    groups.push(currentGroup);
+                    i = j;
+                }
+            }
+
+            groups.forEach(group => {
+                if (group.name !== "") {
+                    let price = (group.price !== undefined && group.price !== "" && !isNaN(group.price)) ? parseFloat(group.price) : calculateStudioPrice(studioId, group.count, isHoliday);
+                    if (group.paid) {
+                        grandTotal += price;
+                    }
+                }
+            });
+            return grandTotal;
+        }
+
+        function renderAll() {
+            if (typeof updateClockAndDay === 'function') updateClockAndDay();
+            let dailyView = document.getElementById('dailyViewContainer');
+            let monthlyView = document.getElementById('monthlyViewContainer');
+
+            if (activeDate === 'recap') {
+                dailyView.style.display = 'none';
+                monthlyView.style.display = 'flex';
+                renderMonthlyReport();
+            } else {
+                dailyView.style.display = 'flex';
+                monthlyView.style.display = 'none';
+
+                let currentData = getDayData(activeDate);
+                let isHoliday = !!holidays[activeDate];
+
+                let totalS1 = renderStudioTable('1', currentData.studio1, document.querySelector('#tableStudio1 tbody'), isHoliday);
+                let totalS2 = renderStudioTable('2', currentData.studio2, document.querySelector('#tableStudio2 tbody'), isHoliday);
+                let totalLes = renderLesTable(currentData.les);
+
+                document.getElementById('totalStudio1').textContent = formatRupiah(totalS1);
+                document.getElementById('totalStudio2').textContent = formatRupiah(totalS2);
+                document.getElementById('totalLes').textContent = formatRupiah(totalLes);
+
+                document.getElementById('recapS1').textContent = formatRupiah(totalS1);
+                document.getElementById('recapS2').textContent = formatRupiah(totalS2);
+                document.getElementById('recapLes').textContent = formatRupiah(totalLes);
+
+                let grandTotal = totalS1 + totalS2 + totalLes;
+                document.getElementById('grandTotal').textContent = formatRupiah(grandTotal);
+            }
+        }
+
+        function renderMonthlyReport() {
+            let tbody = document.querySelector('#monthlyReportTable tbody');
+            tbody.innerHTML = "";
+
+            let mTotalS1 = 0, mTotalS2 = 0, mTotalLes = 0, mGrandTotal = 0;
+
+            let daysInMonth = new Date(currentYear, currentMonth + 1, 0).getDate();
+            for (let d = 1; d <= daysInMonth; d++) {
+                let dayRes = calculateDayTotals(d);
+                mTotalS1 += dayRes.s1;
+                mTotalS2 += dayRes.s2;
+                mTotalLes += dayRes.les;
+                mGrandTotal += dayRes.total;
+
+                let isHol = holidays[d];
+                let tr = document.createElement('tr');
+                tr.innerHTML = `
+                    <td class="fw-bold text-center ${isHol ? 'table-danger' : ''}">Tgl ${d} ${isHol ? '(Libur)' : ''}</td>
+                    <td class="text-end text-primary">${formatRupiah(dayRes.s1)}</td>
+                    <td class="text-end text-success">${formatRupiah(dayRes.s2)}</td>
+                    <td class="text-end">${formatRupiah(dayRes.les)}</td>
+                    <td class="text-end fw-bold text-dark">${formatRupiah(dayRes.total)}</td>
+                    <td class="text-muted small">${isHol ? 'Hari Libur / Tanggal Merah' : 'Hari Biasa'}</td>
+                `;
+                tbody.appendChild(tr);
+            }
+
+            document.getElementById('monthTotalS1').textContent = formatRupiah(mTotalS1);
+            document.getElementById('monthTotalS2').textContent = formatRupiah(mTotalS2);
+            document.getElementById('monthTotalLes').textContent = formatRupiah(mTotalLes);
+            document.getElementById('monthGrandTotal').textContent = formatRupiah(mGrandTotal);
+            document.getElementById('monthlyReportTitle').textContent = `📊 Laporan Pendapatan Bulan ${monthNames[currentMonth]} ${currentYear}`;
+        }
+
+        function exportToExcel() {
+            let tableHTML = document.getElementById('monthlyReportTable').outerHTML;
+            let title = `Laporan Pendapatan Musikalita Studio - ${monthNames[currentMonth]} ${currentYear}`;
+            
+            let excelFile = `
+                <html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:x="urn:schemas-microsoft-com:office:excel" xmlns="http://www.w3.org/TR/REC-html40">
+                <head><meta charset="utf-8"><title>${title}</title></head>
+                <body>
+                    <h3>${title}</h3>
+                    ${tableHTML}
+                </body>
+                </html>
+            `;
+
+            let blob = new Blob([excelFile], { type: 'application/vnd.ms-excel' });
+            let link = document.createElement('a');
+            link.href = URL.createObjectURL(blob);
+            link.download = `Rekap_Pendapatan_${monthNames[currentMonth]}_${currentYear}.xls`;
+            link.click();
+        }
+
+        function downloadJSONBackup() {
+            let backupData = {
+                month: currentMonth,
+                year: currentYear,
+                masterData: masterData,
+                holidays: holidays,
+                exportDate: new Date().toISOString()
+            };
+            let dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(backupData, null, 2));
+            let dlAnchor = document.createElement('a');
+            dlAnchor.setAttribute("href", dataStr);
+            dlAnchor.setAttribute("download", `Backup_Musikalita_${monthNames[currentMonth]}_${currentYear}.json`);
+            document.body.appendChild(dlAnchor);
+            dlAnchor.click();
+            dlAnchor.remove();
+        }
+
+        function uploadJSONRestore() {
+            let fileInput = document.getElementById('jsonFileInput');
+            if (fileInput.files.length === 0) {
+                alert("Pilih file JSON terlebih dahulu!");
+                return;
+            }
+            let file = fileInput.files[0];
+            let reader = new FileReader();
+            reader.onload = function(e) {
+                try {
+                    let parsed = JSON.parse(e.target.result);
+                    if (parsed.masterData && parsed.holidays !== undefined) {
+                        currentMonth = parsed.month !== undefined ? parsed.month : currentMonth;
+                        currentYear = parsed.year !== undefined ? parsed.year : currentYear;
+
+                        localStorage.setItem('selectedMonth', currentMonth);
+                        localStorage.setItem('selectedYear', currentYear);
+                        localStorage.setItem(`masterData_${currentMonth}_${currentYear}`, JSON.stringify(parsed.masterData));
+                        localStorage.setItem(`holidays_${currentMonth}_${currentYear}`, JSON.stringify(parsed.holidays));
+
+                        document.getElementById('monthSelect').value = currentMonth;
+                        document.getElementById('yearSelect').value = currentYear;
+
+                        masterData = parsed.masterData;
+                        holidays = parsed.holidays;
+
+                        renderDateBar();
+                        renderAll();
+                        alert("Data berhasil dipulihkan (Restore)!");
+                    } else {
+                        alert("Format file JSON tidak valid!");
+                    }
+                } catch (err) {
+                    alert("Gagal membaca file JSON: " + err.message);
+                }
+            };
+            reader.readAsText(file);
+        }
+
+        function toggleEditPrice(studioId, slot) {
+            let currentData = getDayData(activeDate);
+            let dbData = studioId === '1' ? currentData.studio1 : currentData.studio2;
+            if (dbData[slot]) {
+                let newEditingState = !dbData[slot].editing;
+                let startIdx = timeSlots.indexOf(slot);
+                let targetName = (dbData[slot].name || "").trim().toLowerCase();
+
+                if (startIdx !== -1 && targetName !== "") {
+                    for (let k = startIdx; k < timeSlots.length; k++) {
+                        let s = timeSlots[k];
+                        let sName = (dbData[s] && dbData[s].name) ? dbData[s].name.trim().toLowerCase() : "";
+                        if (sName === targetName) {
+                            dbData[s].editing = newEditingState;
+                        } else {
+                            break;
+                        }
+                    }
+                } else {
+                    dbData[slot].editing = newEditingState;
+                }
+
+                localStorage.setItem(getStorageKey(), JSON.stringify(masterData));
+                renderAll();
+            }
+        }
+
+        // --- GENERATE TEKS SHARE JADWAL KOSONG PER 2 JAM ---
+        function getBlockSlots(studioId) {
+            let blocks = [];
+            let startHour = (studioId === '1') ? 9 : 8;
+            let endLimit = (studioId === '1') ? 23 : 22;
+            
+            for (let h = startHour; h < endLimit; h += 2) {
+                let sH = String(h).padStart(2, '0') + ".00";
+                let eH = String(h + 2).padStart(2, '0') + ".00";
+                blocks.push({
+                    label: `${sH}-${eH}`,
+                    slots: [
+                        `${sH} - ${String(h+1).padStart(2, '0')}.00`,
+                        `${String(h+1).padStart(2, '0')}.00 - ${eH}`
+                    ]
+                });
+            }
+            return blocks;
+        }
+
+        function openShareTextModal() {
+            if (activeDate === 'recap') {
+                alert("Pilih tanggal terlebih dahulu untuk share jadwal!");
+                return;
+            }
+
+            let currentData = getDayData(activeDate);
+            let s1Data = currentData.studio1;
+            let s2Data = currentData.studio2;
+
+            let dayNamesIndo = ["Minggu", "Senin", "Selasa", "Rabu", "Kamis", "Jumat", "Sabtu"];
+            let dateObj = new Date(currentYear, currentMonth, parseInt(activeDate));
+            let dayName = dayNamesIndo[dateObj.getDay()];
+            let dateStr = `Hari ${dayName} tanggal ${activeDate} ${monthNames[currentMonth]} ${currentYear}`;
+
+            let textResult = `Untuk ${dateStr} kosong dijam berikut ya kak😊🙏🏻\n\nStudio 1`;
+            
+            let blocksS1 = getBlockSlots('1');
+            let hasFreeS1 = false;
+            let s1Lines = [];
+            blocksS1.forEach(block => {
+                let isFree = block.slots.every(slot => {
+                    let item = s1Data[slot];
+                    return !item || !item.name || item.name.trim() === "";
+                });
+                if (isFree) {
+                    hasFreeS1 = true;
+                    s1Lines.push(`•⁠  ⁠${block.label}`);
+                }
+            });
+
+            if (hasFreeS1) {
+                textResult += "\n" + s1Lines.join("\n");
+            } else {
+                textResult += "\n•⁠  ⁠(Full Terisi)";
+            }
+
+            textResult += "\n\nStudio 2";
+            
+            let blocksS2 = getBlockSlots('2');
+            let hasFreeS2 = false;
+            let s2Lines = [];
+            blocksS2.forEach(block => {
+                let isFree = block.slots.every(slot => {
+                    let item = s2Data[slot];
+                    return !item || !item.name || item.name.trim() === "";
+                });
+                if (isFree) {
+                    hasFreeS2 = true;
+                    s2Lines.push(`•⁠  ⁠${block.label}`);
+                }
+            });
+
+            if (hasFreeS2) {
+                textResult += "\n" + s2Lines.join("\n");
+            } else {
+                textResult += "\n•⁠  ⁠(Full Terisi)";
+            }
+
+            document.getElementById('shareTextarea').value = textResult;
+            document.getElementById('shareTextModal').style.display = 'flex';
+        }
+
+        function closeShareTextModal() {
+            document.getElementById('shareTextModal').style.display = 'none';
+        }
+
+        function copyShareText() {
+            let textarea = document.getElementById('shareTextarea');
+            textarea.select();
+            textarea.setSelectionRange(0, 99999);
+            navigator.clipboard.writeText(textarea.value).then(() => {
+                // Notifikasi alert berhasil disalin telah dihapus sesuai permintaan
+                closeShareTextModal();
+            }).catch(err => {
+                alert("Gagal menyalin teks: " + err);
+            });
+        }
+
+        function renderStudioTable(studioId, dbData, tbodyElement, isHoliday) {
+            tbodyElement.innerHTML = "";
+            let groups = [];
+            let i = 0;
+            let grandTotal = 0;
+
+            while (i < timeSlots.length) {
+                let slot = timeSlots[i];
+                let item = dbData[slot] || { name: "", price: "", editing: false, paid: false };
+                let name = item.name ? item.name.trim() : "";
+
+                if (name === "") {
+                    groups.push({ name: "", slots: [slot], count: 1, price: "", editing: false, paid: false });
+                    i++;
+                } else {
+                    let currentGroup = { name: name, slots: [slot], count: 1, price: item.price, editing: !!item.editing, paid: item.paid };
+                    let j = i + 1;
+                    while (j < timeSlots.length) {
+                        let nextSlot = timeSlots[j];
+                        let nextItem = dbData[nextSlot] || { name: "", price: "", editing: false, paid: false };
+                        let nextName = nextItem.name ? nextItem.name.trim() : "";
+                        if (nextName.toLowerCase() === name.toLowerCase()) {
+                            currentGroup.slots.push(nextSlot);
+                            currentGroup.count++;
+                            j++;
+                        } else {
+                            break;
+                        }
+                    }
+                    groups.push(currentGroup);
+                    i = j;
+                }
+            }
+
+            groups.forEach(group => {
+                let price = 0;
+                if (group.name !== "") {
+                    price = (group.price !== undefined && group.price !== "" && !isNaN(group.price)) ? parseFloat(group.price) : calculateStudioPrice(studioId, group.count, isHoliday);
+                    if (group.paid) {
+                        grandTotal += price;
+                    }
+                }
+
+                let rowClass = "";
+                if (group.name !== "") {
+                    rowClass = group.paid ? "status-paid" : "status-unpaid";
+                }
+
+                let actionBtnHTML = "";
+                if (group.name !== "") {
+                    let startTime = group.slots[0].split(" - ")[0];
+                    let endTime = group.slots[group.slots.length - 1].split(" - ")[1];
+                    let formattedTimeSlot = `(${group.count} jam) ${startTime} - ${endTime}`;
+
+                    if (group.paid) {
+                        actionBtnHTML = `<button class="btn btn-success btn-sm py-0 px-1" style="font-size: 0.7rem;" onclick="downloadJPG('Studio ${studioId}', '${group.name}', '${formattedTimeSlot}', '${formatRupiah(price)}', 'NOTA LUNAS')">Nota Lunas</button>`;
+                    } else {
+                        actionBtnHTML = `<button class="btn btn-warning btn-sm py-0 px-1 text-dark fw-bold" style="font-size: 0.7rem;" onclick="downloadJPG('Studio ${studioId}', '${group.name}', '${formattedTimeSlot}', '${formatRupiah(price)}', 'INVOICE TAGIHAN')">Invoice Tagihan</button>`;
+                    }
+                }
+
+                let lastSlotOfGroup = group.slots[group.slots.length - 1];
+                let groupBottomDivider = needsBlockDivider(studioId, lastSlotOfGroup) ? 'border-bottom: 3px solid #212529 !important;' : '';
+
+                group.slots.forEach((slot, index) => {
+                    let tr = document.createElement('tr');
+                    if (rowClass) tr.classList.add(rowClass);
+
+                    let isSlotDivider = needsBlockDivider(studioId, slot);
+                    let slotTdStyle = isSlotDivider ? 'border-bottom: 3px solid #212529 !important;' : '';
+
+                    let html = `<td class="fw-bold text-center" style="${slotTdStyle}">${slot}</td>`;
+
+                    if (index === 0) {
+                        let priceDisplayHTML = "";
+                        if (group.name === "") {
+                            priceDisplayHTML = `<span class="text-muted">-</span>`;
+                        } else if (group.editing) {
+                            priceDisplayHTML = `
+                                <div class="d-flex align-items-center gap-1">
+                                    <input type="number" class="editable-input text-end studio-price-input fw-bold bg-white border border-primary" data-studio="${studioId}" data-slot="${group.slots[0]}" value="${group.price !== undefined ? group.price : ''}" placeholder="${price}">
+                                    <button class="btn btn-success btn-sm py-0 px-1" style="font-size: 0.7rem;" title="Simpan Harga" onclick="toggleEditPrice('${studioId}', '${group.slots[0]}')">💾</button>
+                                </div>
+                            `;
+                        } else {
+                            priceDisplayHTML = `
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="fw-bold text-success">${formatRupiah(price)}</span>
+                                    <button class="btn btn-outline-secondary btn-sm py-0 px-1" style="font-size: 0.65rem;" title="Edit Harga Manual" onclick="toggleEditPrice('${studioId}', '${group.slots[0]}')">✏️</button>
+                                </div>
+                            `;
+                        }
+
+                        let nameDisplayHTML = "";
+                        let slotsAttr = group.slots.join(",");
+                        if (group.name === "") {
+                            nameDisplayHTML = `<input type="text" class="editable-input studio-input" data-studio="${studioId}" data-slot="${slot}" data-slots="${slotsAttr}" data-field="name" value="" placeholder="Nama...">`;
+                        } else if (group.editing) {
+                            nameDisplayHTML = `<input type="text" class="editable-input fw-bold studio-input bg-white border border-primary" data-studio="${studioId}" data-slot="${group.slots[0]}" data-slots="${slotsAttr}" data-field="name" value="${escapeHtml(group.name)}" placeholder="Nama...">`;
+                        } else {
+                            nameDisplayHTML = `<span class="fw-bold d-block px-1">${escapeHtml(group.name)} <small class="fw-normal text-muted">(${group.count} jam)</small></span>`;
+                        }
+
+                        if (group.count > 1) {
+                            html += `
+                                <td rowspan="${group.count}" class="${rowClass}" style="${groupBottomDivider}">
+                                    ${nameDisplayHTML}
+                                </td>
+                                <td rowspan="${group.count}" class="${rowClass}" style="${groupBottomDivider}">
+                                    ${priceDisplayHTML}
+                                </td>
+                                <td rowspan="${group.count}" class="${rowClass} text-center" style="${groupBottomDivider}">
+                                    <input type="checkbox" class="form-check-input studio-checkbox" data-studio="${studioId}" data-slot="${group.slots[0]}" ${group.paid ? 'checked' : ''} style="cursor: pointer; transform: scale(1.2);">
+                                </td>
+                                <td rowspan="${group.count}" class="${rowClass} text-center" style="${groupBottomDivider}">
+                                    ${actionBtnHTML}
+                                </td>
+                            `;
+                        } else {
+                            html += `
+                                <td class="${rowClass}" style="${groupBottomDivider}">
+                                    ${nameDisplayHTML}
+                                </td>
+                                <td class="${rowClass}" style="${groupBottomDivider}">
+                                    ${priceDisplayHTML}
+                                </td>
+                                <td class="${rowClass} text-center" style="${groupBottomDivider}">
+                                    <input type="checkbox" class="form-check-input studio-checkbox" data-studio="${studioId}" data-slot="${slot}" ${group.paid ? 'checked' : ''} style="cursor: pointer; transform: scale(1.2);">
+                                </td>
+                                <td class="${rowClass} text-center" style="${groupBottomDivider}">
+                                    ${actionBtnHTML}
+                                </td>
+                            `;
+                        }
+                    }
+                    tr.innerHTML = html;
+                    tbodyElement.appendChild(tr);
+                });
+            });
+            return grandTotal;
+        }
+
+        function renderLesTable(dbLes) {
+            let tbody = document.querySelector('#tableLes tbody');
+            tbody.innerHTML = "";
+            let totalLes = 0;
+
+            dbLes.forEach((item, index) => {
+                let costNum = parseFloat(item.cost) || 0;
+                let hasName = item.name && item.name.trim() !== "";
+                
+                if (hasName && item.paid) {
+                    totalLes += costNum;
+                }
+
+                let rowClass = "";
+                if (hasName) {
+                    rowClass = item.paid ? "status-paid" : "status-unpaid";
+                }
+
+                let tr = document.createElement('tr');
+                if (rowClass) tr.classList.add(rowClass);
+
+                tr.innerHTML = `
+                    <td class="${rowClass}"><input type="text" class="editable-input les-input" data-index="${index}" data-field="name" value="${escapeHtml(item.name)}" placeholder="Nama"></td>
+                    <td class="${rowClass}"><input type="text" class="editable-input les-input" data-index="${index}" data-field="room" value="${escapeHtml(item.room)}" placeholder="Ruang"></td>
+                    <td class="${rowClass}"><input type="text" class="editable-input les-input text-center" data-index="${index}" data-field="hours" value="${escapeHtml(item.hours)}" placeholder="Jam"></td>
+                    <td class="${rowClass}"><input type="text" class="editable-input les-input text-end fw-bold text-success" data-index="${index}" data-field="cost" value="${escapeHtml(item.cost)}" placeholder="Biaya (Rp)"></td>
+                    <td class="${rowClass} text-center">
+                        <input type="checkbox" class="form-check-input les-checkbox" data-index="${index}" ${item.paid ? 'checked' : ''} style="cursor: pointer; transform: scale(1.2);">
+                    </td>
+                `;
+                tbody.appendChild(tr);
+            });
+            return totalLes;
+        }
+
+        function downloadJPG(studioName, clientName, timeSlot, priceText, docTitle) {
+            document.getElementById('invTitle').textContent = docTitle;
+            document.getElementById('invDate').textContent = `Tanggal ${activeDate} ${monthNames[currentMonth]} ${currentYear}`;
+            document.getElementById('invStudio').textContent = studioName;
+            document.getElementById('invName').textContent = clientName;
+            document.getElementById('invTime').textContent = timeSlot;
+            document.getElementById('invPrice').textContent = priceText;
+            document.getElementById('invTotalLabel').textContent = docTitle === 'NOTA LUNAS' ? 'Total Dibayar:' : 'Total Tagihan:';
+
+            let modal = document.getElementById('invoiceModal');
+            modal.style.display = 'flex';
+
+            let card = document.getElementById('invoiceContent');
+            html2canvas(card, { scale: 2 }).then(canvas => {
+                let link = document.createElement('a');
+                link.download = `${docTitle}_${clientName}_${studioName}_Tgl${activeDate}_${monthNames[currentMonth]}.jpg`.replace(/\s+/g, '_');
+                link.href = canvas.toDataURL('image/jpeg', 0.9);
+                link.click();
+                modal.style.display = 'none';
+            });
+        }
+
+        function formatRupiah(angka) {
+            if (!angka || angka === 0) return "Rp 0";
+            return "Rp " + angka.toLocaleString('id-ID');
+        }
+
+        function escapeHtml(text) {
+            if (!text) return "";
+            return text.replace(/"/g, '&quot;').replace(/'/g, '&#039;');
+        }
+
+        // --- SISTEM ALARM & AUDIO PINTAR ---
+        let audioCtx = null;
+        let alarmInterval = null;
+
+        function playAlarmSound() {
+            if (!audioCtx) {
+                audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+            }
+            if (alarmInterval) clearInterval(alarmInterval);
+
+            alarmInterval = setInterval(() => {
+                if (!audioCtx) return;
+                let osc = audioCtx.createOscillator();
+                let gain = audioCtx.createGain();
+                osc.type = 'square';
+                osc.frequency.setValueAtTime(880, audioCtx.currentTime);
+                gain.gain.setValueAtTime(0.2, audioCtx.currentTime);
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start();
+                osc.stop(audioCtx.currentTime + 0.2);
+            }, 400);
+        }
+
+        function stopAlarm() {
+            if (alarmInterval) {
+                clearInterval(alarmInterval);
+                alarmInterval = null;
+            }
+            document.getElementById('alarmModal').style.display = 'none';
+        }
+
+        function triggerAlarmPopup(title, studioName, clientName, message) {
+            document.getElementById('alarmTitle').textContent = title;
+            document.getElementById('alarmStudioName').textContent = studioName;
+            document.getElementById('alarmClientName').textContent = `Pemesan: ${clientName || '-'}`;
+            document.getElementById('alarmMessage').textContent = message;
+            document.getElementById('alarmModal').style.display = 'flex';
+            playAlarmSound();
+        }
+
+        function updateClockAndDay() {
+            let now = new Date();
+            let hours = now.getHours();
+            let minutes = now.getMinutes();
+            let seconds = now.getSeconds();
+
+            let timeString = String(hours).padStart(2, '0') + ":" + String(minutes).padStart(2, '0') + ":" + String(seconds).padStart(2, '0');
+            document.getElementById('liveClock').textContent = timeString;
+
+            let dayNamesIndo = ["Minggu", "Senin", "Selasa", "Rabu", "Kamis", "Jumat", "Sabtu"];
+            let dayName = "";
+            if (activeDate === 'recap') {
+                dayName = dayNamesIndo[now.getDay()];
+            } else {
+                let d = parseInt(activeDate) || 1;
+                let dateObj = new Date(currentYear, currentMonth, d);
+                dayName = dayNamesIndo[dateObj.getDay()];
+            }
+            document.getElementById('liveDay').textContent = dayName;
+        }
+
+        function checkReminders() {
+            let now = new Date();
+            let cYear = now.getFullYear();
+            let cMonth = now.getMonth();
+            let cDate = now.getDate();
+
+            updateClockAndDay();
+
+            if (cYear !== currentYear || cMonth !== currentMonth || parseInt(activeDate) !== cDate) {
+                return;
+            }
+
+            let todayData = getDayData(cDate);
+
+            ['1', '2'].forEach(sId => {
+                let sData = sId === '1' ? todayData.studio1 : todayData.studio2;
+                let groups = getStudioGroups(sData);
+
+                groups.forEach((group, index) => {
+                    if (group.name === "") return;
+
+                    let startTimeStr = group.slots[0].split(" - ")[0];
+                    let endTimeStr = group.slots[group.slots.length - 1].split(" - ")[1];
+
+                    let [startH, startM] = startTimeStr.split('.').map(Number);
+                    let [endH, endM] = endTimeStr.split('.').map(Number);
+
+                    let startTotalMin = startH * 60 + startM;
+                    let endTotalMin = endH * 60 + endM;
+                    let currentTotalMin = hours * 60 + minutes;
+
+                    let keyBase = `${cDate}_${sId}_${startTimeStr}`;
+
+                    if (currentTotalMin === startTotalMin - 10 && seconds === 0) {
+                        let alertKey = `${keyBase}_start_10`;
+                        if (!triggeredAlarms[alertKey]) {
+                            triggeredAlarms[alertKey] = true;
+                            triggerAlarmPopup("🚨 WAKTU MULAI SEGERA", `Studio ${sId}`, group.name, `Sesi booking akan dimulai dalam 10 menit (${startTimeStr})!`);
+                        }
+                    }
+
+                    if (currentTotalMin === startTotalMin - 5 && seconds === 0) {
+                        let alertKey = `${keyBase}_start_5`;
+                        if (!triggeredAlarms[alertKey]) {
+                            triggeredAlarms[alertKey] = true;
+                            triggerAlarmPopup("🚨 PERSIAPAN SESI MULAI", `Studio ${sId}`, group.name, `Sesi booking akan dimulai dalam 5 menit (${startTimeStr})!`);
+                        }
+                    }
+
+                    if (currentTotalMin === endTotalMin - 5 && seconds === 0) {
+                        let alertKey = `${keyBase}_end_5`;
+                        if (!triggeredAlarms[alertKey]) {
+                            triggeredAlarms[alertKey] = true;
+                            triggerAlarmPopup("⚠️ SESI AKAN BERAKHIR", `Studio ${sId}`, group.name, `Waktu sesi booking akan habis dalam 5 menit (${endTimeStr})!`);
+                        }
+                    }
+
+                    if (currentTotalMin === endTotalMin && seconds === 0) {
+                        let alertKey = `${keyBase}_ended`;
+                        if (!triggeredAlarms[alertKey]) {
+                            triggeredAlarms[alertKey] = true;
+
+                            let nextGroup = groups[index + 1];
+                            if (nextGroup && nextGroup.name && nextGroup.name.trim() !== "") {
+                                let nextStartTime = nextGroup.slots[0].split(" - ")[0];
+                                let nextEndTime = nextGroup.slots[nextGroup.slots.length - 1].split(" - ")[1];
+                                triggerAlarmPopup(
+                                    "🔔 PERGANTIAN SESI STUDIO",
+                                    `Studio ${sId}`,
+                                    group.name,
+                                    `Sesi telah selesai (${endTimeStr}). SEGERA PERSIAPKAN STUDIO untuk pemesan berikutnya: [ ${nextGroup.name} ] (${nextStartTime} - ${nextEndTime})!`
+                                );
+                            } else {
+                                triggerAlarmPopup(
+                                    "🔔 WAKTU SESI HABIS",
+                                    `Studio ${sId}`,
+                                    group.name,
+                                    `Sesi booking telah selesai (${endTimeStr}). Tidak ada jadwal booking setelah ini.`
+                                );
+                            }
+                        }
+                    }
+                });
+            });
+        }
+
+        function getStudioGroups(dbData) {
+            let groups = [];
+            let i = 0;
+            while (i < timeSlots.length) {
+                let slot = timeSlots[i];
+                let item = dbData[slot] || { name: "" };
+                let name = item.name ? item.name.trim() : "";
+
+                if (name === "") {
+                    i++;
+                } else {
+                    let currentGroup = { name: name, slots: [slot] };
+                    let j = i + 1;
+                    while (j < timeSlots.length) {
+                        let nextSlot = timeSlots[j];
+                        let nextItem = dbData[nextSlot] || { name: "" };
+                        let nextName = nextItem.name ? nextItem.name.trim() : "";
+                        if (nextName.toLowerCase() === name.toLowerCase()) {
+                            currentGroup.slots.push(nextSlot);
+                            j++;
+                        } else {
+                            break;
+                        }
+                    }
+                    groups.push(currentGroup);
+                    i = j;
+                }
+            }
+            return groups;
+        }
+
+        setInterval(checkReminders, 1000);
+
+        document.addEventListener('input', function(e) {
+            if (activeDate === 'recap') return;
+            let currentData = getDayData(activeDate);
+            if (e.target.classList.contains('studio-input')) {
+                let studioId = e.target.getAttribute('data-studio');
+                let slot = e.target.getAttribute('data-slot');
+                let slotsAttr = e.target.getAttribute('data-slots');
+                let val = e.target.value;
+                let dbData = studioId === '1' ? currentData.studio1 : currentData.studio2;
+                if (dbData[slot]) {
+                    let targetSlots = (dbData[slot].editing && slotsAttr) ? slotsAttr.split(",") : [slot];
+                    targetSlots.forEach(s => {
+                        if (dbData[s]) {
+                            dbData[s].name = val;
+                            if (val.trim() === "") {
+                                dbData[s].editing = false;
+                                dbData[s].price = "";
+                                dbData[s].paid = false;
+                            }
+                        }
+                    });
+                    localStorage.setItem(getStorageKey(), JSON.stringify(masterData));
+                }
+            } else if (e.target.classList.contains('studio-price-input')) {
+                let studioId = e.target.getAttribute('data-studio');
+                let slot = e.target.getAttribute('data-slot');
+                let val = e.target.value;
+                let dbData = studioId === '1' ? currentData.studio1 : currentData.studio2;
+                if (dbData[slot]) {
+                    dbData[slot].price = val;
+                    localStorage.setItem(getStorageKey(), JSON.stringify(masterData));
+                }
+            } else if (e.target.classList.contains('les-input')) {
+                let idx = e.target.getAttribute('data-index');
+                let field = e.target.getAttribute('data-field');
+                let val = e.target.value;
+                currentData.les[idx][field] = val;
+                localStorage.setItem(getStorageKey(), JSON.stringify(masterData));
+            }
+        });
+
+        document.addEventListener('change', function(e) {
+            if (activeDate === 'recap') return;
+            let currentData = getDayData(activeDate);
+            if (e.target.classList.contains('studio-checkbox')) {
+                let studioId = e.target.getAttribute('data-studio');
+                let slot = e.target.getAttribute('data-slot');
+                let isChecked = e.target.checked;
+                let dbData = studioId === '1' ? currentData.studio1 : currentData.studio2;
+                
+                let targetName = dbData[slot].name.trim().toLowerCase();
+                for (let s in dbData) {
+                    if (dbData[s].name && dbData[s].name.trim().toLowerCase() === targetName) {
+                        dbData[s].paid = isChecked;
+                    }
+                }
+                localStorage.setItem(getStorageKey(), JSON.stringify(masterData));
+                renderAll();
+            } else if (e.target.classList.contains('les-checkbox')) {
+                let idx = e.target.getAttribute('data-index');
+                let isChecked = e.target.checked;
+                currentData.les[idx].paid = isChecked;
+                localStorage.setItem(getStorageKey(), JSON.stringify(masterData));
+                renderAll();
+            }
+        });
+
+        document.addEventListener('blur', function(e) {
+            if (e.target.classList.contains('studio-input')) {
+                let studioId = e.target.getAttribute('data-studio');
+                let slot = e.target.getAttribute('data-slot');
+                let currentData = getDayData(activeDate);
+                let dbData = studioId === '1' ? currentData.studio1 : currentData.studio2;
+                if (dbData[slot] && dbData[slot].editing) {
+                    return; // Tetap dalam mode edit sampai tombol simpan (💾) ditekan
+                }
+                renderAll();
+            } else if (e.target.classList.contains('les-input')) {
+                renderAll();
+            }
+        }, true);
+
+        function resetStudio(studioId) {
+            if (activeDate === 'recap') return;
+            let currentData = getDayData(activeDate);
+            if (confirm(`Reset jadwal Studio ${studioId} untuk Tanggal ${activeDate} ${monthNames[currentMonth]} ${currentYear}?`)) {
+                if (studioId === '1') {
+                    currentData.studio1 = getDefaultStudioData();
+                } else {
+                    currentData.studio2 = getDefaultStudioData();
+                }
+                localStorage.setItem(getStorageKey(), JSON.stringify(masterData));
+                renderAll();
+            }
+        }
+
+        function resetLes() {
+            if (activeDate === 'recap') return;
+            let currentData = getDayData(activeDate);
+            if (confirm(`Reset data Ruang Les untuk Tanggal ${activeDate} ${monthNames[currentMonth]} ${currentYear}?`)) {
+                currentData.les = getDefaultLesData();
+                localStorage.setItem(getStorageKey(), JSON.stringify(masterData));
+                renderAll();
+            }
+        }
+
+        renderDateBar();
+        renderAll();
+    </script>
+</body>
+</html>
